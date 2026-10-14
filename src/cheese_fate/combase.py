@@ -32,7 +32,7 @@ class ComBaseExport:
     """Tidy ComBase data.
 
     ``records``: one row per record with ``record_id, batch_id, source_id, organism, food,
-    conditions, raw_milk``.
+    conditions, raw_milk, export_file`` (the first workbook that holds the record).
     ``counts``: ``record_id, time_h, log_count``.
     ``conditions``: ``record_id, variable, time_h, value, origin`` with variable in
     ``temperature_c``, ``ph`` or ``aw``. ``origin`` is ``series`` for time series and
@@ -78,7 +78,7 @@ def load_exports(paths: str | Path | list[Path]) -> ComBaseExport:
     records, counts, conditions = [], [], []
     for file in files:
         workbook = pd.ExcelFile(file)
-        records.append(pd.read_excel(workbook, RECORD_SHEET))
+        records.append(pd.read_excel(workbook, RECORD_SHEET).assign(export_file=file.name))
         if COUNT_SHEET in workbook.sheet_names:
             counts.append(pd.read_excel(workbook, COUNT_SHEET))
         for sheet, (column, variable) in CONDITION_SHEETS.items():
@@ -146,7 +146,10 @@ def _tidy_records(raw: pd.DataFrame) -> pd.DataFrame:
     data["source_id"] = data["record_id"].map(source_id)
     data["conditions"] = data["conditions"].fillna("")
     data["raw_milk"] = data["conditions"].str.contains(r"\bRaw\b", regex=True)
-    columns = ["record_id", "batch_id", "source_id", "organism", "food", "conditions", "raw_milk"]
+    columns = [
+        "record_id", "batch_id", "source_id", "organism", "food", "conditions", "raw_milk",
+        "export_file",
+    ]
     return data[columns].reset_index(drop=True)
 
 

@@ -19,10 +19,11 @@ cheeses/
 ├── data/
 │   ├── raw/combase_cheese/     # ComBase exports (not tracked; see its README)
 │   ├── processed/cheese/       # generated observation tables (not tracked)
+│   ├── record_manifest.csv     # every curve's ComBase Record ID, export file, analysed or why not
 │   └── lab_links_verified.csv  # verified LAB links for the Ec/Sa study
 ├── scripts/
 │   ├── download_combase.py     # re-download the ComBase exports
-│   ├── build_dataset.py        # exports -> observation tables + data audit
+│   ├── build_dataset.py        # exports -> observation tables, record manifest, data audit
 │   ├── run_baseline.py         # mechanistic baseline, grouped CV
 │   ├── run_experiments.py      # all models x input modes x origins, grouped CV
 │   └── analyze_experiments.py  # RQ1-RQ6 tables, SHAP test, time-to-safe, figures
@@ -79,7 +80,8 @@ This writes:
 - `reports/data_audit.csv`: data availability per organism;
 - `data/processed/cheese/observations_escherichia_coli.csv` (297 curves, 2835 observations);
 - `data/processed/cheese/observations_staphylococcus_aureus.csv` (223 curves, 2070
-  observations).
+  observations);
+- `data/record_manifest.csv`: one row per curve (520), tracked in git (see below).
 
 Each row is one measured log count with aligned temperature, pH, aw and same-batch LAB count.
 Every aligned value that was not measured at that exact time has an `*_interpolated` flag.
@@ -136,16 +138,33 @@ LAB record could be verified: same treatment and replicate in the record name, a
 pH, aw and temperature series (a unique match). The study's other pathogen records match only a
 non-inoculated control or several LAB records, so they stay without LAB.
 
+## Tracing curves to ComBase
+
+`data/record_manifest.csv` lets anyone check every curve against ComBase without this
+repository redistributing the data. Each row gives:
+
+- `record_id`: the ComBase Record ID (search for it in the ComBase Browser);
+- `export_file`: the downloaded workbook that holds it;
+- source, batch, cheese, number of counts and not-detected counts, first and last time;
+- the first and last log counts as exported (`-0.01` is ComBase's "not detected" symbol);
+- which conditions are measured (`temperature_origin`, `has_ph`, `has_aw`,
+  `has_same_batch_lab`);
+- `analysed` and, when false, `exclusion_reason`.
+
+Of the 520 curves, 373 are analysed (222 *E. coli*, 151 *S. aureus*). The other 147 have no
+temperature profile, no detected count or no observation after the first detected count.
+
 ## Data and licence
 
 The code is released under the MIT licence (`LICENSE`); cite it with `CITATION.cff`. The
 ComBase records are not redistributed here: download them from ComBase
 (<https://www.combase.cc>) under its terms of use, either by hand or with
-`scripts/download_combase.py`, into `data/raw/combase_cheese/exports/`.
+`scripts/download_combase.py`, into `data/raw/combase_cheese/exports/`. Only the record IDs and
+summary values in `data/record_manifest.csv` and `data/lab_links_verified.csv` are included.
 
 ## Current status
 
-- **Done and tested (37 tests):**
+- **Done and tested (44 tests):**
   - data download, parsing and curation;
   - the mechanistic baseline;
   - ML-only models: censored GBT, GRU and LSTM;

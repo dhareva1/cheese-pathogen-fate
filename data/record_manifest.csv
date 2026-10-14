@@ -1,0 +1,521 @@
+record_id,export_file,organism,source_id,batch_id,food,raw_milk,n_counts,n_not_detected,first_time_h,last_time_h,first_log_count,last_log_count,temperature_origin,has_ph,has_aw,has_same_batch_lab,analysed,exclusion_reason
+BitBo1_2,export_058.xlsx,Escherichia coli,BitBo,BitBo1,Bitto DOP cheese,True,20,4,0.0,1897.0,-0.01,1.48,series,True,True,True,True,
+BitBo2_2,export_058.xlsx,Escherichia coli,BitBo,BitBo2,Bitto DOP cheese,True,18,1,0.0,1777.0,-0.01,3.95,series,True,False,True,True,
+BitBo3_2,export_058.xlsx,Escherichia coli,BitBo,BitBo3,Bitto DOP cheese,True,17,6,0.0,1561.0,-0.01,-0.01,series,True,False,True,True,
+BitMa1_2,export_058.xlsx,Escherichia coli,BitMa,BitMa1,Bitto DOP cheese,True,20,0,0.0,2137.0,2.3,1.95,series,True,False,True,True,
+BitMa2_2,export_058.xlsx,Escherichia coli,BitMa,BitMa2,Bitto DOP cheese,True,19,5,0.0,1969.0,-0.01,-0.01,series,True,False,True,True,
+BitMa3_2,export_058.xlsx,Escherichia coli,BitMa,BitMa3,Bitto DOP cheese,True,18,14,0.0,1801.0,3.08,-0.01,series,True,False,True,True,
+CN01k_1_2,export_060.xlsx,Escherichia coli,CN,CN01k_1,caprino goat cheese,True,9,7,0.0,672.0,-0.01,-0.01,series,True,True,True,True,
+CN02k_1_2,export_060.xlsx,Escherichia coli,CN,CN02k_1,caprino goat cheese,True,9,7,0.0,672.0,-0.01,-0.01,series,True,False,True,True,
+CN03k_1_2,export_060.xlsx,Escherichia coli,CN,CN03k_1,caprino goat cheese,True,9,4,0.0,672.0,3.27,-0.01,series,True,True,True,True,
+CN04k_1_2,export_060.xlsx,Escherichia coli,CN,CN04k_1,Caprino goat cheese,True,9,8,0.0,744.0,-0.01,-0.01,series,True,False,True,True,
+CN05k_1_2,export_060.xlsx,Escherichia coli,CN,CN05k_1,caprino goat cheese,True,9,6,0.0,720.0,-0.01,-0.01,series,True,True,True,True,
+CN06k_1_2,export_060.xlsx,Escherichia coli,CN,CN06k_1,caprino goat cheese,True,9,5,0.0,768.0,2.14,-0.01,series,True,False,True,True,
+CN07k_1_2,export_060.xlsx,Escherichia coli,CN,CN07k_1,caprino goat cheese,True,9,7,0.0,720.0,1.0,-0.01,series,True,False,True,True,
+CN08k_1_2,export_060.xlsx,Escherichia coli,CN,CN08k_1,caprino goat cheese,True,9,9,0.0,720.0,-0.01,-0.01,series,True,False,True,False,no detected count
+CN09k_1_2,export_060.xlsx,Escherichia coli,CN,CN09k_1,caprino goat cheese,True,9,9,0.0,720.0,-0.01,-0.01,series,True,False,True,False,no detected count
+CN31k_1_16,export_060.xlsx,Escherichia coli,CN,CN31k_1,caprino cheese,False,10,0,0.0,1200.0,6.82,1.59,series,True,True,True,True,
+CN31k_2_16,export_060.xlsx,Escherichia coli,CN,CN31k_2,caprino cheese,False,10,0,0.0,1200.0,6.74,0.95,series,True,True,True,True,
+CN32k_1_16,export_060.xlsx,Escherichia coli,CN,CN32k_1,caprino cheese,False,10,1,0.0,1200.0,6.82,-0.01,series,True,True,True,True,
+CN32k_2_16,export_060.xlsx,Escherichia coli,CN,CN32k_2,caprino cheese,False,10,2,0.0,1200.0,6.74,-0.01,series,True,True,True,True,
+CN33k_1_16,export_061.xlsx,Escherichia coli,CN,CN33k_1,caprino cheese,False,9,0,0.0,624.0,6.82,2.61,series,True,True,True,True,
+CN33k_2_16,export_061.xlsx,Escherichia coli,CN,CN33k_2,caprino cheese,False,9,0,0.0,624.0,6.74,2.51,series,True,True,True,True,
+CN34k_1_16,export_061.xlsx,Escherichia coli,CN,CN34k_1,caprino cheese,False,9,2,0.0,624.0,6.82,-0.01,series,True,True,True,True,
+CN34k_2_16,export_061.xlsx,Escherichia coli,CN,CN34k_2,caprino cheese,False,9,2,0.0,624.0,6.74,-0.01,series,True,True,True,True,
+Cas_cerc-2_2,export_059.xlsx,Escherichia coli,Cas,Cas_cerc-2,Casolet cheese,False,6,5,0.0,672.0,-0.01,-0.01,series,True,False,True,True,
+Cas_pres-1_2,export_059.xlsx,Escherichia coli,Cas,Cas_pres-1,Casolet cheese,False,6,4,0.0,696.0,1.0,-0.01,series,True,False,True,True,
+Cas_pres-2_2,export_059.xlsx,Escherichia coli,Cas,Cas_pres-2,Casolet cheese,False,6,3,0.0,672.0,-0.01,-0.01,series,True,False,True,True,
+D244_1,export_055.xlsx,Escherichia coli,D,D244,brie cheese,False,5,0,0.0,144.0,3.92,8.28,static,True,True,False,True,
+D244_2,export_055.xlsx,Escherichia coli,D,D244,brie cheese,False,5,0,0.0,144.0,3.79,8.64,static,True,True,False,True,
+D244_3,export_055.xlsx,Escherichia coli,D,D244,brie cheese,False,6,0,0.0,192.0,3.92,6.0,static,True,True,False,True,
+D244_4,export_055.xlsx,Escherichia coli,D,D244,brie cheese,False,5,0,0.0,192.0,3.79,6.0,static,True,True,False,True,
+D244_5,export_055.xlsx,Escherichia coli,D,D244,brie cheese,False,7,0,0.0,408.0,3.92,6.0,static,True,True,False,True,
+D244_6,export_055.xlsx,Escherichia coli,D,D244,brie cheese,False,7,0,0.0,408.0,3.79,6.67,static,True,True,False,True,
+D244_7,export_055.xlsx,Escherichia coli,D,D244,brie cheese,False,7,0,0.0,528.0,3.92,2.54,static,True,True,False,True,
+D244_8,export_055.xlsx,Escherichia coli,D,D244,brie cheese,False,7,0,0.0,528.0,3.79,2.18,static,True,True,False,True,
+ELC0221,export_061.xlsx,Escherichia coli,ELC,ELC0221,Grana Padano cheese,False,5,3,0.0,840.0,6.64,-0.01,series,False,False,False,True,
+ELC0226,export_061.xlsx,Escherichia coli,ELC,ELC0226,Grana Padano cheese,False,5,3,0.0,864.0,6.61,-0.01,series,False,False,False,True,
+ELC0853,export_056.xlsx,Escherichia coli,ELC,ELC0853,queso fresco cheese,False,11,0,0.0,480.0,3.5,7.4,static,True,False,False,True,
+EcM23_Brie_P,export_071.xlsx,Escherichia coli,EcM,EcM23_Brie_P,Brie Cheese,False,15,0,0.0,1009.17,4.61,2.3,missing,True,True,False,False,no temperature profile
+EcM23_Brie_R,export_071.xlsx,Escherichia coli,EcM,EcM23_Brie_R,Brie Cheese,False,15,0,0.0,1009.17,4.67,7.75,missing,True,True,False,False,no temperature profile
+EcM23_Cheddar_P,export_071.xlsx,Escherichia coli,EcM,EcM23_Cheddar_P,Cheddar Cheese,False,29,0,0.0,3551.17,6.79,2.08,missing,True,True,False,False,no temperature profile
+EcM23_Cheddar_R,export_071.xlsx,Escherichia coli,EcM,EcM23_Cheddar_R,Cheddar Cheese,False,29,0,0.0,3551.17,6.72,3.38,missing,True,True,False,False,no temperature profile
+EcM23_Feta_15C_P,export_071.xlsx,Escherichia coli,EcM,EcM23_Feta_15C_P,Feta Cheese,False,20,0,0.0,1897.58,6.76,1.6,missing,True,True,False,False,no temperature profile
+EcM23_Feta_15C_R,export_071.xlsx,Escherichia coli,EcM,EcM23_Feta_15C_R,Feta Cheese,False,20,0,0.0,1897.58,7.19,1.6,missing,True,True,False,False,no temperature profile
+EcM23_Feta_5C_P,export_071.xlsx,Escherichia coli,EcM,EcM23_Feta_5C_P,Feta Cheese,False,20,0,0.0,2449.75,6.76,3.76,missing,True,True,False,False,no temperature profile
+EcM23_Feta_5C_R,export_072.xlsx,Escherichia coli,EcM,EcM23_Feta_5C_R,Feta Cheese,False,20,0,0.0,2449.75,7.19,2.6,missing,True,True,False,False,no temperature profile
+EcM23_Gouda_P,export_071.xlsx,Escherichia coli,EcM,EcM23_Gouda_P,Gouda Cheese,False,20,0,0.0,1897.33,6.64,1.9,missing,True,True,False,False,no temperature profile
+EcM23_Gouda_R,export_071.xlsx,Escherichia coli,EcM,EcM23_Gouda_R,Gouda Cheese,False,21,0,0.0,2064.75,6.58,2.6,missing,True,True,False,False,no temperature profile
+EcR31_Brie_P,export_071.xlsx,Escherichia coli,EcR,EcR31_Brie_P,Brie Cheese,False,15,0,0.0,1009.0,4.83,6.58,missing,True,True,False,False,no temperature profile
+EcR31_Brie_R,export_071.xlsx,Escherichia coli,EcR,EcR31_Brie_R,Brie Cheese,False,15,0,0.0,1009.0,4.8,7.15,missing,True,True,False,False,no temperature profile
+EcR31_Cheddar_P,export_071.xlsx,Escherichia coli,EcR,EcR31_Cheddar_P,Cheddar Cheese,False,28,0,0.0,3719.92,6.83,1.6,missing,True,True,False,False,no temperature profile
+EcR31_Cheddar_R,export_071.xlsx,Escherichia coli,EcR,EcR31_Cheddar_R,Cheddar Cheese,False,29,0,0.0,4057.5,6.82,6.9,missing,True,True,False,False,no temperature profile
+EcR31_Feta_15C_P,export_072.xlsx,Escherichia coli,EcR,EcR31_Feta_15C_P,Feta Cheese,False,21,0,0.0,2304.25,6.93,1.6,missing,True,True,False,False,no temperature profile
+EcR31_Feta_15C_R,export_072.xlsx,Escherichia coli,EcR,EcR31_Feta_15C_R,Feta Cheese,False,21,0,0.0,2304.25,6.7,1.9,missing,True,True,False,False,no temperature profile
+EcR31_Feta_5C_P,export_072.xlsx,Escherichia coli,EcR,EcR31_Feta_5C_P,Feta Cheese,False,21,0,0.0,2855.92,6.93,6.04,missing,True,True,False,False,no temperature profile
+EcR31_Feta_5C_R,export_072.xlsx,Escherichia coli,EcR,EcR31_Feta_5C_R,Feta Cheese,False,21,0,0.0,2855.92,6.7,6.45,missing,True,True,False,False,no temperature profile
+EcR31_Gouda_P,export_071.xlsx,Escherichia coli,EcR,EcR31_Gouda_P,Gouda Cheese,False,19,0,0.0,1464.08,6.83,2.64,missing,True,True,False,False,no temperature profile
+EcR31_Gouda_R,export_071.xlsx,Escherichia coli,EcR,EcR31_Gouda_R,Gouda Cheese,False,21,0,0.0,1992.33,6.79,2.56,missing,True,True,False,False,no temperature profile
+Ec_Gc_B1,export_072.xlsx,Escherichia coli,Ec,Ec_Gc_B1,Raw goat milk cheese,True,9,0,0.0,720.0,4.7,6.69,series,True,True,False,True,
+Ec_Gc_B2,export_072.xlsx,Escherichia coli,Ec,Ec_Gc_B2,Raw goat milk cheese,True,9,0,0.0,720.0,4.89,6.54,series,True,True,False,True,
+Ec_Gc_B3,export_072.xlsx,Escherichia coli,Ec,Ec_Gc_B3,Raw goat milk cheese,True,9,0,0.0,720.0,4.74,6.88,series,True,True,False,True,
+Ec_LRcheese_R1,export_072.xlsx,Escherichia coli,Ec,Ec_LRcheese_R1,Formai de mut cheese,True,14,0,0.0,3168.0,5.39,1.89,series,True,True,False,True,
+Ec_LRcheese_R2,export_072.xlsx,Escherichia coli,Ec,Ec_LRcheese_R2,Formai de mut cheese,True,13,0,0.0,2880.0,5.2,2.36,series,True,True,False,True,
+Ec_SRcheese_R1,export_072.xlsx,Escherichia coli,Ec,Ec_SRcheese_R1,Stracchino valsassina cheese,True,13,0,0.0,1992.0,5.94,7.23,series,True,True,False,True,
+Ec_SRcheese_R2,export_072.xlsx,Escherichia coli,Ec,Ec_SRcheese_R2,Stracchino valsassina cheese,True,13,0,0.0,1992.0,5.77,6.94,series,True,True,False,True,
+Ec_SRcheese_R3,export_072.xlsx,Escherichia coli,Ec,Ec_SRcheese_R3,Stracchino valsassina cheese,True,13,0,0.0,1992.0,5.74,6.81,series,True,True,False,True,
+Ec_goatcheese_T1_R1,export_072.xlsx,Escherichia coli,Ec,Ec_goatcheese_T1_R1,Formagella di capra cheese,True,8,6,0.0,720.0,0.01,0.01,series,True,False,False,True,
+Ec_goatcheese_T1_R2,export_072.xlsx,Escherichia coli,Ec,Ec_goatcheese_T1_R2,Formagella di capra cheese,True,8,4,0.0,720.0,0.01,0.01,series,True,False,False,True,
+Ec_goatcheese_T1_R3,export_072.xlsx,Escherichia coli,Ec,Ec_goatcheese_T1_R3,Formagella di capra cheese,True,8,3,0.0,720.0,0.01,0.01,series,True,False,False,True,
+Ec_goatcheese_T2_R1,export_072.xlsx,Escherichia coli,Ec,Ec_goatcheese_T2_R1,Formagella di capra cheese,True,8,0,0.0,720.0,5.04,5.79,series,True,False,False,True,
+Ec_goatcheese_T2_R2,export_072.xlsx,Escherichia coli,Ec,Ec_goatcheese_T2_R2,Formagella di capra cheese,True,8,0,0.0,720.0,5.07,5.43,series,True,False,False,True,
+Ec_goatcheese_T2_R3,export_072.xlsx,Escherichia coli,Ec,Ec_goatcheese_T2_R3,Formagella di capra cheese,True,8,0,0.0,720.0,5.11,5.84,series,True,False,False,True,
+Ec_goatcheese_T3_R1,export_072.xlsx,Escherichia coli,Ec,Ec_goatcheese_T3_R1,Formagella di capra cheese,True,8,7,0.0,720.0,0.01,0.01,series,True,False,False,True,
+Ec_goatcheese_T3_R2,export_073.xlsx,Escherichia coli,Ec,Ec_goatcheese_T3_R2,Formagella di capra cheese,True,8,8,0.0,720.0,0.01,0.01,series,True,False,False,False,no detected count
+Ec_goatcheese_T3_R3,export_073.xlsx,Escherichia coli,Ec,Ec_goatcheese_T3_R3,Formagella di capra cheese,True,8,7,0.0,720.0,0.01,0.01,series,True,False,False,True,
+Ecc0319,export_061.xlsx,Escherichia coli,Ecc,Ecc0319,Fontal cheese,False,10,0,0.0,1512.0,1.46,1.46,missing,True,True,False,False,no temperature profile
+FA01k_1_2,export_061.xlsx,Escherichia coli,FA,FA01k_1,asiago DOP,False,10,6,0.5,5542.5,2.96,-0.01,missing,True,True,True,False,no temperature profile
+FA02k_1_2,export_061.xlsx,Escherichia coli,FA,FA02k_1,asiago DOP,False,11,7,0.0,5615.0,2.32,-0.01,missing,True,True,True,False,no temperature profile
+FA03k_1_2,export_061.xlsx,Escherichia coli,FA,FA03k_1,asiago DOP,False,11,7,0.0,5544.0,2.43,-0.01,missing,True,True,True,False,no temperature profile
+FA04k_1_2,export_061.xlsx,Escherichia coli,FA,FA04k_1,asiago DOP,False,11,7,0.0,5542.5,3.41,-0.01,missing,True,True,True,False,no temperature profile
+FA05k_1_2,export_061.xlsx,Escherichia coli,FA,FA05k_1,asiago DOP,False,11,9,0.0,5615.0,3.87,-0.01,missing,True,True,True,False,no temperature profile
+FA06k_1_2,export_061.xlsx,Escherichia coli,FA,FA06k_1,asiago DOP,False,11,9,0.0,5544.0,2.77,-0.01,missing,True,True,True,False,no temperature profile
+FA08k_1_16,export_061.xlsx,Escherichia coli,FA,FA08k_1,asiago DOP,False,14,4,0.0,4872.5,7.0,-0.01,missing,True,True,True,False,no temperature profile
+FA08k_2_16,export_061.xlsx,Escherichia coli,FA,FA08k_2,asiago DOP,False,14,3,0.0,4872.5,7.14,-0.01,missing,True,True,True,False,no temperature profile
+FA10k_1_16,export_062.xlsx,Escherichia coli,FA,FA10k_1,asiago DOP,False,14,2,0.0,8926.0,7.47,-0.01,missing,True,True,True,False,no temperature profile
+FA10k_2_16,export_062.xlsx,Escherichia coli,FA,FA10k_2,asiago DOP,False,13,1,0.0,5568.0,7.41,-0.01,missing,True,True,True,False,no temperature profile
+FA11k_1_2,export_062.xlsx,Escherichia coli,FA,FA11k_1,Formaggio Alpe Semigrasso,False,8,0,0.0,2400.0,2.81,4.69,missing,True,True,True,False,no temperature profile
+FA12k_1_2,export_062.xlsx,Escherichia coli,FA,FA12k_1,Formaggio Alpe Semigrasso,False,7,4,0.0,2304.0,3.5,-0.01,missing,True,True,True,False,no temperature profile
+FA13k_1_2,export_062.xlsx,Escherichia coli,FA,FA13k_1,Formaggio Alpe Semigrasso,False,8,5,0.0,2328.0,2.77,-0.01,missing,True,True,True,False,no temperature profile
+FA14k_1_2,export_062.xlsx,Escherichia coli,FA,FA14k_1,Formaggio Alpe Semigrasso,False,8,0,0.0,2379.0,3.3,4.56,missing,True,True,True,False,no temperature profile
+FA15k_1_2,export_062.xlsx,Escherichia coli,FA,FA15k_1,Formaggio Alpe Semigrasso,False,7,6,0.0,1606.0,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+FA16k_1_2,export_062.xlsx,Escherichia coli,FA,FA16k_1,Formaggio Alpe Semigrasso,False,7,7,0.0,1606.0,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+FA17k_1_2,export_062.xlsx,Escherichia coli,FA,FA17k_1,Formaggio Alpe Semigrasso,False,8,0,0.0,2375.0,1.47,2.79,missing,True,True,True,False,no temperature profile
+FA18k_1_2,export_062.xlsx,Escherichia coli,FA,FA18k_1,Formaggio Alpe Semigrasso,False,7,6,0.0,2281.0,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+FA19k_1_2,export_062.xlsx,Escherichia coli,FA,FA19k_1,Formaggio Alpe Semigrasso,False,8,6,0.0,2303.0,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+FCosA1_2,export_062.xlsx,Escherichia coli,FCosA,FCosA1,Cosacaveddu Ibleo cheese,False,10,0,0.0,1300.33,1.15,3.28,series,False,False,True,True,
+FCosT1_2,export_062.xlsx,Escherichia coli,FCosT,FCosT1,Cosacaveddu Ibleo cheese,False,10,6,0.0,1273.75,1.26,-0.01,series,False,True,True,True,
+FoFor3_2,export_062.xlsx,Escherichia coli,FoFor,FoFor3,Fontal cheese,False,12,5,1.5,1870.0,-0.01,2.38,series,True,False,True,True,
+FoMon1_2,export_062.xlsx,Escherichia coli,FoMon,FoMon1,Fontal cheese,False,16,13,0.42,2020.0,-0.01,-0.01,series,True,False,True,True,
+Indus_B01,export_055.xlsx,Escherichia coli,Indus,Indus_B01,cheese,False,6,0,0.0,3360.0,7.45,6.2,static,True,True,False,True,
+Indus_B02,export_055.xlsx,Escherichia coli,Indus,Indus_B02,cheese,False,5,0,0.0,2688.0,7.45,3.3,static,True,True,False,True,
+Indus_B03,export_055.xlsx,Escherichia coli,Indus,Indus_B03,cheese,False,6,0,0.0,3360.0,7.45,6.79,static,True,True,False,True,
+Indus_B04,export_055.xlsx,Escherichia coli,Indus,Indus_B04,cheese,False,6,0,0.0,3360.0,7.45,4.08,static,True,True,False,True,
+Indus_B17,export_055.xlsx,Escherichia coli,Indus,Indus_B17,cheese,False,5,0,0.0,3360.0,5.66,3.85,static,True,True,False,True,
+Indus_B18,export_055.xlsx,Escherichia coli,Indus,Indus_B18,cheese,False,5,0,0.0,3360.0,5.66,4.76,static,True,True,False,True,
+Indus_B19,export_054.xlsx,Escherichia coli,Indus,Indus_B19,cheese,False,5,0,0.0,3360.0,5.66,2.4,static,True,True,False,True,
+Indus_B20,export_055.xlsx,Escherichia coli,Indus,Indus_B20,cheese,False,5,1,0.0,3360.0,5.66,-0.01,static,True,True,False,True,
+J123_Ec,export_055.xlsx,Escherichia coli,J,J123_Ec,model of cheese brine,False,5,0,0.0,672.0,6.3,4.1,static,True,True,False,True,
+J125_Ec,export_056.xlsx,Escherichia coli,J,J125_Ec,model of cheese brine,False,5,0,0.0,672.0,6.3,3.3,static,True,True,False,True,
+J127_Ec,export_055.xlsx,Escherichia coli,J,J127_Ec,model of cheese brine,False,5,0,0.0,840.0,6.3,4.0,static,True,True,False,True,
+J128_Ec,export_055.xlsx,Escherichia coli,J,J128_Ec,model of cheese brine,False,5,0,0.0,840.0,6.3,4.3,static,True,True,False,True,
+J129_Ec,export_055.xlsx,Escherichia coli,J,J129_Ec,model of cheese brine,False,5,0,0.0,840.0,6.3,4.4,static,True,True,False,True,
+J130_Ec,export_056.xlsx,Escherichia coli,J,J130_Ec,model of cheese brine,False,5,0,0.0,840.0,6.3,3.3,static,True,True,False,True,
+J131_Ec,export_056.xlsx,Escherichia coli,J,J131_Ec,model of cheese brine,False,5,0,0.0,840.0,6.3,3.5,static,True,True,False,True,
+J132_Ec,export_056.xlsx,Escherichia coli,J,J132_Ec,model of cheese brine,False,5,0,0.0,840.0,6.3,4.2,static,True,True,False,True,
+LGP0002,export_063.xlsx,Escherichia coli,LGP,LGP0002,Grana Padano from milk to curd,False,9,6,0.0,46.8,4.32,-0.01,series,True,True,False,True,
+LGP0014,export_063.xlsx,Escherichia coli,LGP,LGP0014,Grana Padano from milk to curd,False,9,4,0.0,46.0,4.38,-0.01,series,True,True,False,True,
+LGP0027,export_063.xlsx,Escherichia coli,LGP,LGP0027,Grana Padano from milk to curd,False,9,6,0.0,45.5,3.65,-0.01,series,True,True,False,True,
+LGP0041,export_063.xlsx,Escherichia coli,LGP,LGP0041,Grana Padano from milk to curd,False,9,5,0.0,44.9,5.18,-0.01,series,True,True,False,True,
+Mar_01,export_056.xlsx,Escherichia coli,Mar,Mar,pasteurized cheddar cheese whey,False,7,1,0.0,672.0,5.0,-0.01,static,True,True,True,True,
+Mar_02,export_056.xlsx,Escherichia coli,Mar,Mar,pasteurized cheddar cheese whey,False,7,1,0.0,672.0,2.11,-0.01,static,True,True,True,True,
+Mar_03,export_056.xlsx,Escherichia coli,Mar,Mar,pasteurized cheddar cheese whey,False,7,0,0.0,672.0,5.05,1.5,static,True,True,True,True,
+Mar_04,export_056.xlsx,Escherichia coli,Mar,Mar,pasteurized cheddar cheese whey,False,7,2,0.0,672.0,1.95,-0.01,static,True,True,True,True,
+Mar_05,export_056.xlsx,Escherichia coli,Mar,Mar,pasteurized cheddar cheese whey,False,7,1,0.0,672.0,5.05,-0.01,static,True,True,True,True,
+Mar_06,export_056.xlsx,Escherichia coli,Mar,Mar,pasteurized cheddar cheese whey,False,7,1,0.0,672.0,2.1,-0.01,static,True,True,True,True,
+Mar_08,export_063.xlsx,Escherichia coli,Mar,Mar,unpasteurized cheddar cheese whey,False,7,4,0.0,672.0,5.0,-0.01,missing,True,False,True,False,no temperature profile
+Mar_10,export_063.xlsx,Escherichia coli,Mar,Mar,unpasteurized cheddar cheese whey,False,7,5,0.0,672.0,2.2,-0.01,missing,True,False,True,False,no temperature profile
+Mar_12,export_063.xlsx,Escherichia coli,Mar,Mar,unpasteurized cheddar cheese whey,False,7,2,0.0,672.0,5.1,-0.01,missing,True,False,True,False,no temperature profile
+Mar_14,export_063.xlsx,Escherichia coli,Mar,Mar,unpasteurized cheddar cheese whey,False,7,3,0.0,672.0,2.2,-0.01,missing,True,False,True,False,no temperature profile
+Mar_16,export_063.xlsx,Escherichia coli,Mar,Mar,unpasteurized cheddar cheese whey,False,7,2,0.0,672.0,5.0,-0.01,missing,True,False,True,False,no temperature profile
+Mar_18,export_063.xlsx,Escherichia coli,Mar,Mar,unpasteurized cheddar cheese whey,False,7,5,0.0,672.0,2.1,-0.01,missing,True,False,True,False,no temperature profile
+PF01k_1_2,export_066.xlsx,Escherichia coli,PF,PF01k_1,Pecorino di Farindola,True,13,6,0.0,3598.5,4.95,-0.01,missing,True,True,True,False,no temperature profile
+PF02k_1_2,export_066.xlsx,Escherichia coli,PF,PF02k_1,Pecorino di Farindola,True,13,4,0.0,3598.5,5.04,-0.01,missing,True,True,True,False,no temperature profile
+PF04k_1_16,export_066.xlsx,Escherichia coli,PF,PF04k_1,Pecorino di Farindola,True,15,2,0.0,3648.0,5.66,-0.01,missing,True,True,True,False,no temperature profile
+PF04k_2_16,export_066.xlsx,Escherichia coli,PF,PF04k_2,Pecorino di Farindola,True,15,1,0.0,3648.0,5.7,-0.01,missing,True,True,True,False,no temperature profile
+PF04k_3_16,export_066.xlsx,Escherichia coli,PF,PF04k_3,Pecorino di Farindola,True,15,1,0.0,3648.0,5.79,-0.01,missing,True,True,True,False,no temperature profile
+PR04k_1_2,export_067.xlsx,Escherichia coli,PR,PR04k_1,provola,False,7,7,0.0,1464.0,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PR04k_2_2,export_067.xlsx,Escherichia coli,PR,PR04k_2,provola,False,7,7,0.0,1464.0,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PR04k_3_2,export_067.xlsx,Escherichia coli,PR,PR04k_3,provola,False,7,7,0.0,1464.0,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PR05k_1_2,export_067.xlsx,Escherichia coli,PR,PR05k_1,provola,False,7,7,0.0,1464.0,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PR05k_2_2,export_067.xlsx,Escherichia coli,PR,PR05k_2,provola,False,7,7,0.0,1464.0,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PR05k_3_2,export_067.xlsx,Escherichia coli,PR,PR05k_3,provola,False,7,6,0.0,1464.0,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PR06k_1_2,export_067.xlsx,Escherichia coli,PR,PR06k_1,provola,False,6,3,0.0,718.5,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PR06k_2_2,export_067.xlsx,Escherichia coli,PR,PR06k_2,provola,False,6,4,0.0,718.5,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PR06k_3_2,export_067.xlsx,Escherichia coli,PR,PR06k_3,provola,False,6,5,0.0,718.5,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PR07k_1_2,export_067.xlsx,Escherichia coli,PR,PR07k_1,provola,False,5,1,0.0,503.0,-0.01,1.47,missing,True,True,True,False,no temperature profile
+PR07k_2_2,export_067.xlsx,Escherichia coli,PR,PR07k_2,provola,False,5,2,0.0,503.0,-0.01,3.15,missing,True,True,True,False,no temperature profile
+PR07k_3_2,export_067.xlsx,Escherichia coli,PR,PR07k_3,provola,False,5,2,0.0,503.0,-0.01,2.65,missing,True,True,True,False,no temperature profile
+PeSi_PA-1_L1_2,export_066.xlsx,Escherichia coli,PeSi,PeSi_PA-1_L1,Pecorino siciliano goat cheese,False,12,10,0.0,1838.0,-0.01,-0.01,series,True,False,True,True,
+PeSi_PA-1_L2_2,export_066.xlsx,Escherichia coli,PeSi,PeSi_PA-1_L2,Pecorino siciliano goat cheese,False,12,1,0.0,1680.0,1.3,-0.01,series,True,False,True,True,
+PeSi_PA-1_L3_2,export_066.xlsx,Escherichia coli,PeSi,PeSi_PA-1_L3,Pecorino siciliano goat cheese,False,7,0,0.0,840.0,3.43,3.56,series,True,False,True,True,
+PeSi_PA-2_L1_2,export_066.xlsx,Escherichia coli,PeSi,PeSi_PA-2_L1,Pecorino siciliano goat cheese,False,12,10,0.0,1622.0,3.23,-0.01,series,True,False,True,True,
+PeSi_PA-3_L1_2,export_066.xlsx,Escherichia coli,PeSi,PeSi_PA-3_L1,Pecorino siciliano goat cheese,False,12,7,0.0,1694.0,1.86,-0.01,series,True,False,True,True,
+PeSi_PA-3_L3_2,export_066.xlsx,Escherichia coli,PeSi,PeSi_PA-3_L3,Pecorino siciliano goat cheese,False,5,3,0.0,480.0,2.3,-0.01,series,True,False,True,True,
+PecFiPZ-2_1_2,export_065.xlsx,Escherichia coli,PecFiPZ,PecFiPZ-2_1,Pecorino di filiano cheese,True,8,7,0.0,1680.0,2.48,-0.01,series,True,True,True,True,
+PecFiPZ-2_3_2,export_065.xlsx,Escherichia coli,PecFiPZ,PecFiPZ-2_3,Pecorino di filiano cheese,True,8,2,0.0,1680.0,4.81,-0.01,series,True,True,True,True,
+PecFiPZ-4_1_2,export_065.xlsx,Escherichia coli,PecFiPZ,PecFiPZ-4_1,Pecorino di filiano cheese,True,8,2,0.0,1680.0,3.0,-0.01,series,True,True,True,True,
+PecFiPZ-4_2_2,export_065.xlsx,Escherichia coli,PecFiPZ,PecFiPZ-4_2,Pecorino di filiano cheese,True,8,0,0.0,1680.0,4.84,5.67,series,True,True,True,True,
+PecFiPZ-5_1_2,export_066.xlsx,Escherichia coli,PecFiPZ,PecFiPZ-5_1,Pecorino di filiano cheese,True,8,6,0.0,1680.0,3.48,-0.01,series,True,True,True,True,
+PecFiPZ-5_2_2,export_066.xlsx,Escherichia coli,PecFiPZ,PecFiPZ-5_2,Pecorino di filiano cheese,True,8,0,0.0,1680.0,4.0,2.48,series,True,True,True,True,
+PecFiPZ-5_3_2,export_066.xlsx,Escherichia coli,PecFiPZ,PecFiPZ-5_3,Pecorino di filiano cheese,True,8,1,0.0,1680.0,4.6,-0.01,series,True,True,True,True,
+PecFiPZ-5_4_2,export_066.xlsx,Escherichia coli,PecFiPZ,PecFiPZ-5_4,Pecorino di filiano cheese,True,8,1,0.0,1680.0,6.34,-0.01,series,True,True,True,True,
+PecFiPZ-5_5_2,export_066.xlsx,Escherichia coli,PecFiPZ,PecFiPZ-5_5,Pecorino di filiano cheese,True,8,2,0.0,1680.0,5.33,-0.01,series,True,True,True,True,
+QU01k_1_16,export_067.xlsx,Escherichia coli,QU,QU01k_1,Quartirolo lombardo DOP cheese,True,15,5,0.33,1970.5,6.82,-0.01,series,True,True,True,True,
+Rav_ec_02,export_067.xlsx,Escherichia coli,Rav,Rav_ec,Raviggiolo fresh cheese,True,8,0,0.0,168.0,9.14,9.12,series,True,False,True,True,
+RoVeAT1_A_2,export_067.xlsx,Escherichia coli,RoVeAT,RoVeAT1_A,Robiola di Roccaverano cheese,True,7,2,0.0,336.0,0.9,-0.01,series,True,False,True,True,
+RoVeAT1_D_2,export_068.xlsx,Escherichia coli,RoVeAT,RoVeAT1_D,Robiola di Roccaverano cheese,True,6,2,0.0,312.0,-0.01,1.85,series,True,False,True,True,
+RoVeAT1_E_2,export_068.xlsx,Escherichia coli,RoVeAT,RoVeAT1_E,Robiola di Roccaverano cheese,True,6,2,0.0,360.0,-0.01,1.48,series,True,False,True,True,
+RoVeAT2_A_2,export_068.xlsx,Escherichia coli,RoVeAT,RoVeAT2_A,Robiola di Roccaverano cheese,True,7,0,0.0,336.0,5.15,3.2,series,True,False,True,True,
+RoVeAT2_B_2,export_068.xlsx,Escherichia coli,RoVeAT,RoVeAT2_B,Robiola di Roccaverano cheese,True,7,0,0.0,336.0,4.62,4.11,series,True,True,True,True,
+RoVeAT2_C_2,export_068.xlsx,Escherichia coli,RoVeAT,RoVeAT2_C,Robiola di Roccaverano cheese,True,5,2,0.0,384.0,-0.01,-0.01,series,True,True,True,True,
+RoVeAT2_D_2,export_068.xlsx,Escherichia coli,RoVeAT,RoVeAT2_D,Robiola di Roccaverano cheese,True,6,0,0.0,312.0,1.0,3.04,series,True,True,True,True,
+RoVeAT3_A_2,export_068.xlsx,Escherichia coli,RoVeAT,RoVeAT3_A,Robiola di Roccaverano cheese,True,7,1,0.0,336.0,5.2,-0.01,series,True,True,True,True,
+RoVeAT3_B_2,export_068.xlsx,Escherichia coli,RoVeAT,RoVeAT3_B,Robiola di Roccaverano cheese,True,7,4,0.0,336.0,2.78,-0.01,series,True,True,True,True,
+Si01K_Rom_2,export_068.xlsx,Escherichia coli,Si,Si01K_Rom,Silter Cheese,False,13,0,0.0,4580.0,1.95,1.95,series,True,True,True,True,
+Si02K_Bar_2,export_068.xlsx,Escherichia coli,Si,Si02K_Bar,Silter Cheese,False,13,5,0.0,4579.75,1.7,-0.01,series,True,True,True,True,
+Si03K_Bac_2,export_068.xlsx,Escherichia coli,Si,Si03K_Bac,Silter Cheese,False,13,4,0.0,4539.0,-0.01,-0.01,series,True,False,True,True,
+Si04K_Spa_2,export_068.xlsx,Escherichia coli,Si,Si04K_Spa,Silter Cheese,False,13,8,0.0,4419.0,2.0,-0.01,series,True,True,True,True,
+Si05K_Bez_2,export_068.xlsx,Escherichia coli,Si,Si05K_Bez,Silter Cheese,False,13,3,0.0,4416.5,-0.01,-0.01,series,True,True,True,True,
+Si06K_Bon_2,export_068.xlsx,Escherichia coli,Si,Si06K_Bon,Silter Cheese,False,13,11,0.0,4075.17,1.3,-0.01,series,True,True,True,True,
+Si07K_Bar_2,export_068.xlsx,Escherichia coli,Si,Si07K_Bar,Silter Cheese,False,13,8,0.0,4340.0,-0.01,-0.01,series,True,True,True,True,
+Si08K_Spa_2,export_069.xlsx,Escherichia coli,Si,Si08K_Spa,Silter Cheese,False,13,10,0.0,4218.5,-0.01,-0.01,series,True,True,True,True,
+Si09K_Bac_2,export_069.xlsx,Escherichia coli,Si,Si09K_Bac,Silter Cheese,False,13,7,0.0,4179.0,-0.01,-0.01,series,True,True,True,True,
+Si10K_Bon_2,export_069.xlsx,Escherichia coli,Si,Si10K_Bon,Silter Cheese,False,13,4,0.0,4075.33,2.78,-0.01,series,True,True,True,True,
+Si11K_Bez_2,export_069.xlsx,Escherichia coli,Si,Si11K_Bez,Silter Cheese,False,12,6,0.0,3913.33,1.3,-0.01,series,True,True,True,True,
+Si12K_Bac_2,export_069.xlsx,Escherichia coli,Si,Si12K_Bac,Silter Cheese,False,13,4,0.0,4587.0,3.9,-0.01,series,True,True,True,True,
+Si13K_Bez_2,export_069.xlsx,Escherichia coli,Si,Si13K_Bez,Silter Cheese,False,13,11,0.0,4515.0,-0.01,-0.01,series,True,True,True,True,
+Si14K_Spa_2,export_069.xlsx,Escherichia coli,Si,Si14K_Spa,Silter Cheese,False,13,4,0.0,4827.0,5.11,-0.01,series,True,True,True,True,
+Si15K_Bon_2,export_069.xlsx,Escherichia coli,Si,Si15K_Bon,Silter Cheese,False,13,9,0.0,4344.75,2.78,-0.01,series,True,True,True,True,
+Si16K_Bar_2,export_069.xlsx,Escherichia coli,Si,Si16K_Bar,Silter Cheese,False,12,5,0.0,4488.0,3.48,-0.01,series,True,False,True,True,
+Si17K_Rom_2,export_069.xlsx,Escherichia coli,Si,Si17K_Rom,Silter Cheese,False,13,6,0.0,4412.5,1.9,-0.01,series,True,True,True,True,
+Si18K_Bac_2,export_069.xlsx,Escherichia coli,Si,Si18K_Bac,Silter Cheese,False,13,12,0.0,4275.0,-0.01,-0.01,series,True,True,True,True,
+Si19K_Spa_2,export_069.xlsx,Escherichia coli,Si,Si19K_Spa,Silter Cheese,False,13,2,0.0,4180.0,1.85,-0.01,series,True,True,True,True,
+Si20K_Bez_2,export_069.xlsx,Escherichia coli,Si,Si20K_Bez,Silter Cheese,False,13,11,0.0,5016.75,-0.01,-0.01,series,True,True,True,True,
+Si21K_Bon_2,export_069.xlsx,Escherichia coli,Si,Si21K_Bon,Silter Cheese,False,13,6,0.0,4555.25,-0.01,-0.01,series,True,False,True,True,
+Si22K_Bar_2,export_069.xlsx,Escherichia coli,Si,Si22K_Bar,Silter Cheese,False,13,8,0.0,4844.0,-0.01,-0.01,series,True,True,True,True,
+TR01k_3_2,export_069.xlsx,Escherichia coli,TR,TR01k_3,Formagella di Tremosine cheese,False,9,7,0.0,1176.0,1.47,-0.01,series,True,False,True,True,
+TR7_65,export_053.xlsx,Escherichia coli,TR,TR7,chedder cheese seasoning 1,False,7,0,0.0,3192.0,5.48,3.13,static,True,False,False,True,
+TR7_66,export_053.xlsx,Escherichia coli,TR,TR7,chedder cheese seasoning 1,False,7,0,0.0,3192.0,5.71,2.46,static,True,False,False,True,
+TR7_67,export_053.xlsx,Escherichia coli,TR,TR7,chedder cheese seasoning 1,False,6,0,0.0,1344.0,5.48,1.0,static,True,False,False,True,
+TR7_68,export_053.xlsx,Escherichia coli,TR,TR7,chedder cheese seasoning 1,False,5,0,0.0,840.0,5.71,1.0,static,True,False,False,True,
+TR7_69,export_053.xlsx,Escherichia coli,TR,TR7,chedder cheese seasoning 2,False,7,0,0.0,3192.0,5.48,2.18,static,True,False,False,True,
+TR7_70,export_053.xlsx,Escherichia coli,TR,TR7,chedder cheese seasoning 2,False,7,0,0.0,3192.0,5.71,1.15,static,True,False,False,True,
+VT01k_1_2,export_070.xlsx,Escherichia coli,VT,VT01k_1,Fomagella Val Trompia cheese,True,9,1,1.0,600.0,7.17,3.93,series,True,False,True,True,
+VT01k_2_2,export_070.xlsx,Escherichia coli,VT,VT01k_2,Fomagella Val Trompia cheese,True,10,0,0.0,600.0,5.5,4.14,series,True,True,True,True,
+VT01k_3_2,export_070.xlsx,Escherichia coli,VT,VT01k_3,Fomagella Val Trompia cheese,True,10,2,0.0,600.0,3.63,2.59,series,True,False,True,True,
+VT02k_1_2,export_070.xlsx,Escherichia coli,VT,VT02k_1,Fomagella Val Trompia cheese,True,9,1,0.0,432.0,-0.01,1.47,series,True,False,True,True,
+VT02k_2_2,export_070.xlsx,Escherichia coli,VT,VT02k_2,Fomagella Val Trompia cheese,True,9,2,0.0,744.0,1.69,-0.01,series,True,False,True,True,
+VT02k_3_2,export_070.xlsx,Escherichia coli,VT,VT02k_3,Fomagella Val Trompia cheese,True,10,1,0.0,600.0,4.0,3.75,series,True,False,True,True,
+VT03k_1_2,export_070.xlsx,Escherichia coli,VT,VT03k_1,Fomagella Val Trompia cheese,True,10,1,0.0,600.0,-0.01,2.32,series,True,False,True,True,
+VT03k_2_2,export_070.xlsx,Escherichia coli,VT,VT03k_2,Fomagella Val Trompia cheese,True,9,0,0.0,600.0,3.41,7.69,series,True,False,True,True,
+VT03k_3_2,export_070.xlsx,Escherichia coli,VT,VT03k_3,Fomagella Val Trompia cheese,True,10,1,0.0,600.0,-0.01,4.45,series,True,True,True,True,
+VT04k_1_2,export_070.xlsx,Escherichia coli,VT,VT04k_1,Fomagella Val Trompia cheese,True,10,1,0.0,600.0,-0.01,3.89,series,True,False,True,True,
+VT04k_2_2,export_070.xlsx,Escherichia coli,VT,VT04k_2,Fomagella Val Trompia cheese,True,9,0,0.0,600.0,1.69,6.29,series,True,False,True,True,
+VT04k_3_2,export_070.xlsx,Escherichia coli,VT,VT04k_3,Fomagella Val Trompia cheese,True,10,4,0.0,600.0,-0.01,-0.01,series,True,False,True,True,
+VT05k_1_2,export_070.xlsx,Escherichia coli,VT,VT05k_1,Fomagella Val Trompia cheese,True,10,1,0.0,600.0,-0.01,2.73,series,True,False,True,True,
+VT05k_2_2,export_070.xlsx,Escherichia coli,VT,VT05k_2,Fomagella Val Trompia cheese,True,9,0,0.0,600.0,2.32,2.96,series,True,False,True,True,
+VT05k_3_2,export_070.xlsx,Escherichia coli,VT,VT05k_3,Fomagella Val Trompia cheese,True,10,9,0.0,600.0,-0.01,-0.01,series,True,True,True,True,
+VT06k_1_2,export_070.xlsx,Escherichia coli,VT,VT06k_1,Fomagella Val Trompia cheese,True,9,0,0.0,576.0,2.57,6.32,series,True,True,True,True,
+VT06k_2_2,export_071.xlsx,Escherichia coli,VT,VT06k_2,Fomagella Val Trompia cheese,True,10,0,0.0,600.0,4.46,6.23,series,True,False,True,True,
+VT06k_3_2,export_071.xlsx,Escherichia coli,VT,VT06k_3,Fomagella Val Trompia cheese,True,10,3,0.0,1728.0,-0.01,4.24,series,True,True,True,True,
+VT07k_1_2,export_071.xlsx,Escherichia coli,VT,VT07k_1,Fomagella Val Trompia cheese,True,8,1,0.0,576.0,-0.01,2.47,series,True,False,True,True,
+VT07k_2_2,export_071.xlsx,Escherichia coli,VT,VT07k_2,Fomagella Val Trompia cheese,True,10,0,0.0,600.0,1.69,3.89,series,True,False,True,True,
+VT07k_3_2,export_071.xlsx,Escherichia coli,VT,VT07k_3,Fomagella Val Trompia cheese,True,10,1,0.0,600.0,2.64,4.89,series,True,False,True,True,
+beta1_2,export_058.xlsx,Escherichia coli,beta,beta1,Taleggio bergamasco cheese,False,7,7,0.0,938.0,-0.01,-0.01,series,True,True,True,False,no detected count
+beta2_2,export_058.xlsx,Escherichia coli,beta,beta2,Taleggio bergamasco cheese,False,7,7,0.0,962.0,-0.01,-0.01,series,True,True,True,False,no detected count
+beta3_2,export_058.xlsx,Escherichia coli,beta,beta3,Taleggio bergamasco cheese,False,7,6,0.0,962.0,-0.01,-0.01,series,True,True,True,True,
+beta4_2,export_058.xlsx,Escherichia coli,beta,beta4,Taleggio bergamasco cheese,False,7,7,0.0,1010.0,-0.01,-0.01,series,True,True,True,False,no detected count
+betb1_2,export_058.xlsx,Escherichia coli,betb,betb1,Taleggio bergamasco cheese,False,7,0,0.0,1058.0,3.6,3.48,series,True,False,True,True,
+betb2_2,export_058.xlsx,Escherichia coli,betb,betb2,Taleggio bergamasco cheese,False,7,1,0.0,962.0,2.78,3.3,series,True,True,True,True,
+betb3_2,export_058.xlsx,Escherichia coli,betb,betb3,Taleggio bergamasco cheese,False,7,3,0.0,962.0,2.78,-0.01,series,True,True,True,True,
+betb4_2,export_058.xlsx,Escherichia coli,betb,betb4,Taleggio bergamasco cheese,False,6,1,0.0,985.75,-0.01,3.18,series,True,True,True,True,
+betc1_2,export_058.xlsx,Escherichia coli,betc,betc1,Taleggio bergamasco cheese,False,7,2,0.0,985.75,2.0,2.0,series,True,True,True,True,
+betc2_2,export_058.xlsx,Escherichia coli,betc,betc2,Taleggio bergamasco cheese,False,7,1,0.0,961.75,-0.01,2.0,series,True,True,True,True,
+betc3_2,export_058.xlsx,Escherichia coli,betc,betc3,Taleggio bergamasco cheese,False,7,7,0.0,985.75,-0.01,-0.01,series,True,True,True,False,no detected count
+betc4_2,export_058.xlsx,Escherichia coli,betc,betc4,Taleggio bergamasco cheese,False,8,1,0.0,986.5,0.95,2.95,series,True,True,True,True,
+capoa01_2,export_059.xlsx,Escherichia coli,capoa,capoa01,Cacio del Po cheese,False,12,10,0.0,1632.83,0.85,-0.01,series,True,True,True,True,
+capoa02_2,export_059.xlsx,Escherichia coli,capoa,capoa02,Cacio del Po cheese,False,12,6,0.0,1657.5,1.74,-0.01,series,True,True,True,True,
+capoa03_2,export_059.xlsx,Escherichia coli,capoa,capoa03,Cacio del Po cheese,False,12,9,0.0,1632.83,3.95,-0.01,series,True,True,True,True,
+capra01_2,export_059.xlsx,Escherichia coli,capra,capra01,Capreggio bergamasco cheese,False,6,1,0.0,986.42,1.0,3.78,series,True,True,True,True,
+caprb01_2,export_059.xlsx,Escherichia coli,caprb,caprb01,Capreggio bergamasco cheese,False,7,5,0.0,818.5,0.95,-0.01,series,True,True,True,True,
+caprb02_2,export_059.xlsx,Escherichia coli,caprb,caprb02,Capreggio bergamasco cheese,False,6,1,0.0,986.42,1.0,2.85,series,True,False,True,True,
+cavpu-FG-4_2_2,export_059.xlsx,Escherichia coli,cavpu,cavpu-FG-4_2,Caciocavallo Silano DOP cheese,False,9,8,0.0,1536.0,3.54,-0.01,series,True,True,True,True,
+cavpu-FG-5_1_2,export_059.xlsx,Escherichia coli,cavpu,cavpu-FG-5_1,Caciocavallo Silano cheese,False,7,6,0.0,1512.0,3.0,-0.01,series,True,True,True,True,
+cavpu-FG-5_2_2,export_059.xlsx,Escherichia coli,cavpu,cavpu-FG-5_2,Caciocavallo Silano cheese,False,8,7,0.0,1512.0,3.3,-0.01,series,True,True,True,True,
+cavpu-FG-5_4_2,export_060.xlsx,Escherichia coli,cavpu,cavpu-FG-5_4,Caciocavallo Silano cheese,False,8,7,0.0,1512.0,2.7,-0.01,series,True,True,True,True,
+cavpu-FG-5_5_2,export_060.xlsx,Escherichia coli,cavpu,cavpu-FG-5_5,Caciocavallo Silano cheese,False,8,7,0.0,1512.0,3.85,-0.01,series,True,True,True,True,
+cosacA1_2,export_061.xlsx,Escherichia coli,cosacA,cosacA1,Cosacaveddu cheese,False,9,7,0.0,1250.0,-0.01,-0.01,series,True,False,True,True,
+cosacB1_2,export_061.xlsx,Escherichia coli,cosacB,cosacB1,Cosacaveddu cheese,False,9,6,1.0,1202.0,3.79,-0.01,series,False,True,True,True,
+crrma01_2,export_061.xlsx,Escherichia coli,crrma,crrma01,Crema di Roma cheese,False,10,10,0.0,1488.0,-0.01,-0.01,series,True,False,True,False,no detected count
+crrma02_2,export_061.xlsx,Escherichia coli,crrma,crrma02,Crema di Roma cheese,False,9,1,0.0,1200.5,4.0,-0.01,series,True,False,True,True,
+crrma03_2,export_061.xlsx,Escherichia coli,crrma,crrma03,Crema di Roma cheese,False,9,0,0.0,1346.25,6.6,3.3,series,True,True,True,True,
+fosA2_2,export_062.xlsx,Escherichia coli,fosA,fosA2,Formaggio di fossa cheese,False,8,6,0.17,3624.17,-0.01,-0.01,series,True,True,True,True,
+fosA3_2,export_062.xlsx,Escherichia coli,fosA,fosA3,Formaggio di fossa cheese,False,8,8,0.17,3624.17,-0.01,-0.01,series,True,False,True,False,no detected count
+fosB1_2,export_062.xlsx,Escherichia coli,fosB,fosB1,Formaggio di fossa cheese,False,8,2,0.5,3624.5,5.38,-0.01,series,True,True,True,True,
+fosB2_2,export_062.xlsx,Escherichia coli,fosB,fosB2,Formaggio di fossa cheese,False,8,3,0.5,3624.5,5.26,-0.01,series,True,True,True,True,
+fosB3_2,export_063.xlsx,Escherichia coli,fosB,fosB3,Formaggio di fossa cheese,False,8,2,0.5,3624.5,3.71,-0.01,series,True,True,True,True,
+fosC1_2,export_063.xlsx,Escherichia coli,fosC,fosC1,Formaggio di fossa cheese,False,8,6,0.0,3624.0,3.26,-0.01,series,True,True,True,True,
+fosC2_2,export_063.xlsx,Escherichia coli,fosC,fosC2,Formaggio di fossa cheese,False,8,8,0.0,3624.0,-0.01,-0.01,series,True,False,True,False,no detected count
+fosC3_2,export_063.xlsx,Escherichia coli,fosC,fosC3,Formaggio di fossa cheese,False,8,7,0.0,3624.0,2.04,-0.01,series,True,True,True,True,
+fosD1_2,export_063.xlsx,Escherichia coli,fosD,fosD1,Formaggio di fossa cheese,False,8,1,0.0,3624.0,2.3,-0.01,series,True,True,True,True,
+fosD2_2,export_063.xlsx,Escherichia coli,fosD,fosD2,Formaggio di fossa cheese,False,8,4,0.0,3624.0,-0.01,-0.01,series,True,True,True,True,
+fosD3_2,export_063.xlsx,Escherichia coli,fosD,fosD3,Formaggio di fossa cheese,False,8,6,0.0,3624.0,-0.01,-0.01,series,True,True,True,True,
+pa011a_2,export_063.xlsx,Escherichia coli,pa,pa011a,Vastedda cheese,False,5,3,0.0,50.75,-0.01,-0.01,series,True,False,True,True,
+pa011b_2,export_063.xlsx,Escherichia coli,pa,pa011b,Vastedda cheese,False,5,2,0.0,53.8,2.85,-0.01,series,True,False,True,True,
+pa013b_2,export_064.xlsx,Escherichia coli,pa,pa013b,Vastedda cheese,False,5,0,0.0,13.13,3.66,6.11,series,True,False,True,True,
+pa013c_2,export_064.xlsx,Escherichia coli,pa,pa013c,Vastedda cheese,False,5,0,0.0,13.55,4.11,3.18,series,True,False,True,True,
+pa013d_2,export_064.xlsx,Escherichia coli,pa,pa013d,Vastedda cheese,False,5,0,0.0,48.55,5.08,4.04,series,True,False,True,True,
+pa014b_2,export_064.xlsx,Escherichia coli,pa,pa014b,Vastedda cheese,False,5,0,0.0,30.8,3.28,4.15,series,True,False,True,True,
+pa014c_2,export_064.xlsx,Escherichia coli,pa,pa014c,Vastedda cheese,False,5,0,0.0,53.27,2.04,1.85,series,True,False,True,True,
+pa014d_2,export_064.xlsx,Escherichia coli,pa,pa014d,Vastedda cheese,False,5,2,0.0,55.58,2.45,-0.01,series,True,False,True,True,
+pa015b_2,export_064.xlsx,Escherichia coli,pa,pa015b,Vastedda cheese,False,5,0,0.0,14.25,1.56,3.58,series,True,False,True,True,
+pa015c_2,export_064.xlsx,Escherichia coli,pa,pa015c,Vastedda cheese,False,5,0,0.0,44.15,2.43,4.08,series,True,False,True,True,
+pa015e_2,export_064.xlsx,Escherichia coli,pa,pa015e,Vastedda cheese,False,5,0,0.0,28.62,3.04,5.08,series,True,True,True,True,
+pa016b_2,export_064.xlsx,Escherichia coli,pa,pa016b,Vastedda cheese,False,5,2,0.0,21.3,-0.01,-0.01,series,True,False,True,True,
+pa016c_2,export_064.xlsx,Escherichia coli,pa,pa016c,Vastedda cheese,False,5,2,0.0,27.75,3.89,-0.01,series,True,True,True,True,
+pa016d_2,export_064.xlsx,Escherichia coli,pa,pa016d,Vastedda cheese,False,5,2,0.0,26.98,3.65,-0.01,series,True,False,True,True,
+pa016e_2,export_064.xlsx,Escherichia coli,pa,pa016e,Vastedda cheese,False,5,0,0.0,26.75,3.63,1.7,series,True,True,True,True,
+pa017a_2,export_064.xlsx,Escherichia coli,pa,pa017a,Vastedda cheese,False,5,0,0.0,30.0,4.15,6.6,series,True,False,True,True,
+pa017b_2,export_065.xlsx,Escherichia coli,pa,pa017b,Vastedda cheese,False,5,0,0.0,101.75,2.99,3.45,series,True,False,True,True,
+pa017c_2,export_065.xlsx,Escherichia coli,pa,pa017c,Vastedda cheese,False,5,2,0.0,29.78,3.56,-0.01,series,True,False,True,True,
+pa018b_2,export_065.xlsx,Escherichia coli,pa,pa018b,Vastedda cheese,False,5,0,0.0,38.45,4.23,1.48,series,True,False,True,True,
+pa018c_2,export_065.xlsx,Escherichia coli,pa,pa018c,Vastedda cheese,False,5,2,0.0,40.47,2.61,-0.01,series,True,False,True,True,
+peboa01_2,export_065.xlsx,Escherichia coli,peboa,peboa01,Pecorino del Viterbese (lago di Bolsena) cheese,False,10,9,0.0,1511.75,-0.01,-0.01,series,True,False,True,True,
+peboa02_2,export_065.xlsx,Escherichia coli,peboa,peboa02,Pecorino del Viterbese (lago di Bolsena) cheese,False,9,3,0.0,1199.67,-0.01,-0.01,series,True,False,True,True,
+peboa03_2,export_065.xlsx,Escherichia coli,peboa,peboa03,Pecorino del Viterbese (lago di Bolsena) cheese,False,7,0,0.0,1391.25,1.7,2.0,series,True,True,True,True,
+peboa04_2,export_065.xlsx,Escherichia coli,peboa,peboa04,Pecorino del Viterbese (lago di Bolsena) cheese,False,10,0,0.0,1344.75,6.78,3.28,series,True,True,True,True,
+pemna01_2,export_066.xlsx,Escherichia coli,pemna,pemna01,Pecorino del Viterbese (Martano Nero) cheese,False,7,7,0.0,1296.0,-0.01,-0.01,series,True,True,True,False,no detected count
+pemna02_2,export_066.xlsx,Escherichia coli,pemna,pemna02,Pecorino del Viterbese (Martano Nero) cheese,False,9,5,5.0,1344.0,-0.01,-0.01,series,True,True,True,True,
+persa01_2,export_066.xlsx,Escherichia coli,persa,persa01,Pecorino del Viterbese cheese,False,10,2,0.83,1347.0,2.34,-0.01,series,False,False,True,True,
+piatSOa1_2,export_066.xlsx,Escherichia coli,piatSOa,piatSOa1,Piattone cheese,False,10,4,0.0,696.42,-0.01,-0.01,series,True,False,True,True,
+ragA1_2,export_067.xlsx,Escherichia coli,ragA,ragA1,Ragusano cheese,False,10,6,0.0,1370.0,3.87,-0.01,series,False,False,True,True,
+robla_01_2,export_067.xlsx,Escherichia coli,robla,robla_01,Robiola lombarda cheese,False,9,0,0.0,1438.5,5.65,3.84,series,True,True,True,True,
+robla_02_2,export_067.xlsx,Escherichia coli,robla,robla_02,Robiola lombarda cheese,False,9,0,0.0,1438.25,4.65,2.26,series,True,True,True,True,
+robla_03_2,export_067.xlsx,Escherichia coli,robla,robla_03,Robiola lombarda cheese,False,9,0,0.0,1438.5,4.76,2.73,series,True,True,True,True,
+scima01_2,export_068.xlsx,Escherichia coli,scima,scima01,Scimudin cheese,False,10,9,0.0,650.16,-0.01,1.95,series,True,False,True,False,no observation after first detected count
+scima02_2,export_068.xlsx,Escherichia coli,scima,scima02,Scimudin cheese,False,10,8,0.0,362.16,-0.01,-0.01,series,True,False,True,True,
+scima03_2,export_068.xlsx,Escherichia coli,scima,scima03,Scimudin cheese,False,10,1,0.0,386.16,-0.01,1.95,series,True,False,True,True,
+BitBo1_6,export_203.xlsx,Staphylococcus aureus,BitBo,BitBo1,Bitto DOP cheese,True,20,6,0.0,1897.0,2.9,-0.01,series,True,True,True,True,
+BitBo2_6,export_203.xlsx,Staphylococcus aureus,BitBo,BitBo2,Bitto DOP cheese,True,18,6,0.0,1777.0,3.2,-0.01,series,True,False,True,True,
+BitBo3_6,export_203.xlsx,Staphylococcus aureus,BitBo,BitBo3,Bitto DOP cheese,True,17,4,0.0,1561.0,3.15,1.48,series,True,False,True,True,
+BitMa1_6,export_203.xlsx,Staphylococcus aureus,BitMa,BitMa1,Bitto DOP cheese,True,20,18,0.0,2137.0,3.48,-0.01,series,True,False,True,True,
+BitMa2_6,export_203.xlsx,Staphylococcus aureus,BitMa,BitMa2,Bitto DOP cheese,True,19,8,0.0,1969.0,3.3,-0.01,series,True,False,True,True,
+BitMa3_6,export_203.xlsx,Staphylococcus aureus,BitMa,BitMa3,Bitto DOP cheese,True,18,15,0.0,1801.0,2.23,-0.01,series,True,False,True,True,
+CN01k_1_6,export_205.xlsx,Staphylococcus aureus,CN,CN01k_1,caprino goat cheese,True,9,9,0.0,672.0,-0.01,-0.01,series,True,True,True,False,no detected count
+CN02k_1_6,export_205.xlsx,Staphylococcus aureus,CN,CN02k_1,caprino goat cheese,True,9,9,0.0,672.0,-0.01,-0.01,series,True,False,True,False,no detected count
+CN03k_1_6,export_205.xlsx,Staphylococcus aureus,CN,CN03k_1,caprino goat cheese,True,9,9,0.0,672.0,-0.01,-0.01,series,True,True,True,False,no detected count
+CN04k_1_6,export_205.xlsx,Staphylococcus aureus,CN,CN04k_1,Caprino goat cheese,True,8,7,0.0,744.0,-0.01,-0.01,series,True,False,True,True,
+CN05k_1_6,export_205.xlsx,Staphylococcus aureus,CN,CN05k_1,caprino goat cheese,True,9,9,0.0,720.0,-0.01,-0.01,series,True,True,True,False,no detected count
+CN06k_1_6,export_205.xlsx,Staphylococcus aureus,CN,CN06k_1,caprino goat cheese,True,9,9,0.0,768.0,-0.01,-0.01,series,True,False,True,False,no detected count
+CN07k_1_6,export_205.xlsx,Staphylococcus aureus,CN,CN07k_1,caprino goat cheese,True,9,9,0.0,720.0,-0.01,-0.01,series,True,False,True,False,no detected count
+CN08k_1_6,export_205.xlsx,Staphylococcus aureus,CN,CN08k_1,caprino goat cheese,True,8,7,24.0,720.0,-0.01,-0.01,series,True,False,True,True,
+CN09k_1_6,export_205.xlsx,Staphylococcus aureus,CN,CN09k_1,caprino goat cheese,True,9,8,0.0,720.0,-0.01,-0.01,series,True,False,True,True,
+CN31k_1_06,export_205.xlsx,Staphylococcus aureus,CN,CN31k_1,caprino cheese,False,10,1,0.0,1200.0,7.0,-0.01,series,True,True,True,True,
+CN31k_2_06,export_205.xlsx,Staphylococcus aureus,CN,CN31k_2,caprino cheese,False,10,1,0.0,1200.0,7.14,-0.01,series,True,True,True,True,
+CN32k_1_06,export_205.xlsx,Staphylococcus aureus,CN,CN32k_1,caprino cheese,False,10,2,0.0,1200.0,7.0,-0.01,series,True,True,True,True,
+CN32k_2_06,export_206.xlsx,Staphylococcus aureus,CN,CN32k_2,caprino cheese,False,10,1,0.0,1200.0,7.14,-0.01,series,True,True,True,True,
+CN33k_1_06,export_206.xlsx,Staphylococcus aureus,CN,CN33k_1,caprino cheese,False,9,0,0.0,624.0,7.0,2.36,series,True,True,True,True,
+CN33k_2_06,export_206.xlsx,Staphylococcus aureus,CN,CN33k_2,caprino cheese,False,9,0,0.0,624.0,7.14,2.43,series,True,True,True,True,
+CN34k_1_06,export_206.xlsx,Staphylococcus aureus,CN,CN34k_1,caprino cheese,False,9,2,0.0,624.0,7.0,-0.01,series,True,True,True,True,
+CN34k_2_06,export_206.xlsx,Staphylococcus aureus,CN,CN34k_2,caprino cheese,False,9,2,0.0,624.0,7.14,-0.01,series,True,True,True,True,
+Cas_cerc-1_6,export_204.xlsx,Staphylococcus aureus,Cas,Cas_cerc-1,Casolet cheese,False,6,5,0.0,696.0,-0.01,-0.01,series,True,True,True,True,
+Cas_cerc-2_6,export_204.xlsx,Staphylococcus aureus,Cas,Cas_cerc-2,Casolet cheese,False,6,3,0.0,672.0,-0.01,1.0,series,True,False,True,True,
+Cas_cerc-3_6,export_204.xlsx,Staphylococcus aureus,Cas,Cas_cerc-3,Casolet cheese,False,6,1,0.0,672.0,1.23,-0.01,series,True,True,True,True,
+ELC0206,export_206.xlsx,Staphylococcus aureus,ELC,ELC0206,Grana Padano cheese,False,5,3,0.0,840.0,6.2,-0.01,series,False,False,False,True,
+ELC0211,export_206.xlsx,Staphylococcus aureus,ELC,ELC0211,Grana Padano cheese,False,5,3,0.0,840.0,6.2,-0.01,series,False,False,False,True,
+ELC0216,export_206.xlsx,Staphylococcus aureus,ELC,ELC0216,Grana Padano cheese,False,5,3,0.0,864.0,6.2,-0.01,series,False,False,False,True,
+Ecc0299,export_206.xlsx,Staphylococcus aureus,Ecc,Ecc0299,Fontal cheese,False,11,10,0.0,1752.0,1.48,-0.01,missing,True,True,False,False,no temperature profile
+Ecc0309,export_206.xlsx,Staphylococcus aureus,Ecc,Ecc0309,Fontal cheese,False,11,10,0.0,1776.0,-0.01,-0.01,missing,True,True,False,False,no temperature profile
+FA01k_1_6,export_206.xlsx,Staphylococcus aureus,FA,FA01k_1,asiago DOP,False,10,8,0.5,5542.5,4.55,-0.01,missing,True,True,True,False,no temperature profile
+FA02k_1_6,export_206.xlsx,Staphylococcus aureus,FA,FA02k_1,asiago DOP,False,11,8,0.0,5615.0,2.73,-0.01,missing,True,True,True,False,no temperature profile
+FA03k_1_6,export_206.xlsx,Staphylococcus aureus,FA,FA03k_1,asiago DOP,False,11,10,0.0,5544.0,2.73,-0.01,missing,True,True,True,False,no temperature profile
+FA04k_1_6,export_206.xlsx,Staphylococcus aureus,FA,FA04k_1,asiago DOP,False,11,9,0.0,5542.5,3.4,-0.01,missing,True,True,True,False,no temperature profile
+FA05k_1_6,export_206.xlsx,Staphylococcus aureus,FA,FA05k_1,asiago DOP,False,11,9,0.0,5615.0,3.43,-0.01,missing,True,True,True,False,no temperature profile
+FA06k_1_6,export_207.xlsx,Staphylococcus aureus,FA,FA06k_1,asiago DOP,False,11,9,0.0,5544.0,2.43,-0.01,missing,True,True,True,False,no temperature profile
+FA08k_1_6,export_207.xlsx,Staphylococcus aureus,FA,FA08k_1,asiago DOP,False,17,3,0.0,8208.0,7.47,-0.01,missing,True,True,True,False,no temperature profile
+FA08k_2_6,export_207.xlsx,Staphylococcus aureus,FA,FA08k_2,asiago DOP,False,16,0,0.0,8208.0,7.7,4.07,missing,True,True,True,False,no temperature profile
+FA10k_1_6,export_207.xlsx,Staphylococcus aureus,FA,FA10k_1,asiago DOP,False,15,0,0.0,8926.0,7.74,1.17,missing,True,True,True,False,no temperature profile
+FA10k_2_6,export_207.xlsx,Staphylococcus aureus,FA,FA10k_2,asiago DOP,False,15,0,0.0,8926.0,7.75,3.04,missing,True,True,True,False,no temperature profile
+FA11k_1_6,export_207.xlsx,Staphylococcus aureus,FA,FA11k_1,Formaggio Alpe Semigrasso,False,8,0,0.0,2400.0,4.85,4.91,missing,True,True,True,False,no temperature profile
+FA12k_1_6,export_207.xlsx,Staphylococcus aureus,FA,FA12k_1,Formaggio Alpe Semigrasso,False,8,7,0.0,2304.0,2.77,-0.01,missing,True,True,True,False,no temperature profile
+FA13k_1_6,export_207.xlsx,Staphylococcus aureus,FA,FA13k_1,Formaggio Alpe Semigrasso,False,8,5,0.0,2328.0,6.77,-0.01,missing,True,True,True,False,no temperature profile
+FA14k_1_6,export_207.xlsx,Staphylococcus aureus,FA,FA14k_1,Formaggio Alpe Semigrasso,False,8,2,0.0,2379.0,4.51,-0.01,missing,True,True,True,False,no temperature profile
+FA15k_1_6,export_207.xlsx,Staphylococcus aureus,FA,FA15k_1,Formaggio Alpe Semigrasso,False,7,6,0.0,1606.0,2.17,-0.01,missing,True,True,True,False,no temperature profile
+FA16k_1_6,export_207.xlsx,Staphylococcus aureus,FA,FA16k_1,Formaggio Alpe Semigrasso,False,7,4,0.0,1606.0,3.34,-0.01,missing,True,True,True,False,no temperature profile
+FA17k_1_6,export_207.xlsx,Staphylococcus aureus,FA,FA17k_1,Formaggio Alpe Semigrasso,False,8,1,0.0,2375.0,4.64,-0.01,missing,True,True,True,False,no temperature profile
+FA18k_1_6,export_207.xlsx,Staphylococcus aureus,FA,FA18k_1,Formaggio Alpe Semigrasso,False,7,4,0.0,2281.0,3.38,-0.01,missing,True,True,True,False,no temperature profile
+FA19k_1_6,export_207.xlsx,Staphylococcus aureus,FA,FA19k_1,Formaggio Alpe Semigrasso,False,8,4,0.0,2303.0,5.41,-0.01,missing,True,True,True,False,no temperature profile
+FCosA1_6,export_207.xlsx,Staphylococcus aureus,FCosA,FCosA1,Cosacaveddu Ibleo cheese,False,10,0,0.0,1300.33,2.34,3.69,series,False,False,True,True,
+FCosT1_6,export_207.xlsx,Staphylococcus aureus,FCosT,FCosT1,Cosacaveddu Ibleo cheese,False,10,2,0.0,1273.75,2.16,-0.01,series,False,True,True,True,
+Indus_B05,export_202.xlsx,Staphylococcus aureus,Indus,Indus_B05,cheese,False,6,0,0.0,3360.0,7.86,8.46,static,True,True,False,True,
+Indus_B06,export_202.xlsx,Staphylococcus aureus,Indus,Indus_B06,cheese,False,6,0,0.0,3360.0,7.86,4.0,static,True,True,False,True,
+Indus_B07,export_202.xlsx,Staphylococcus aureus,Indus,Indus_B07,cheese,False,6,0,0.0,3360.0,6.72,7.45,static,True,True,False,True,
+Indus_B08,export_202.xlsx,Staphylococcus aureus,Indus,Indus_B08,cheese,False,6,0,0.0,3360.0,6.72,6.48,static,True,True,False,True,
+Indus_B21,export_201.xlsx,Staphylococcus aureus,Indus,Indus_B21,cheese,False,5,0,0.0,3360.0,5.57,5.26,static,True,True,False,True,
+Indus_B22,export_202.xlsx,Staphylococcus aureus,Indus,Indus_B22,cheese,False,5,0,0.0,3360.0,5.57,4.74,static,True,True,False,True,
+Indus_B23,export_201.xlsx,Staphylococcus aureus,Indus,Indus_B23,cheese,False,5,0,0.0,3360.0,5.57,4.3,static,True,True,False,True,
+Indus_B24,export_202.xlsx,Staphylococcus aureus,Indus,Indus_B24,cheese,False,5,0,0.0,3360.0,5.57,3.48,static,True,True,False,True,
+Indus_B25,export_201.xlsx,Staphylococcus aureus,Indus,Indus_B25,cheese,False,5,0,0.0,3360.0,5.78,4.62,static,True,True,False,True,
+Indus_B26,export_202.xlsx,Staphylococcus aureus,Indus,Indus_B26,cheese,False,5,0,0.0,3360.0,5.78,2.7,static,True,True,False,True,
+Indus_B27,export_201.xlsx,Staphylococcus aureus,Indus,Indus_B27,cheese,False,5,0,0.0,3360.0,5.78,6.9,static,True,True,False,True,
+Indus_B28,export_202.xlsx,Staphylococcus aureus,Indus,Indus_B28,cheese,False,5,0,0.0,3360.0,5.78,5.45,static,True,True,False,True,
+Indus_S04,export_201.xlsx,Staphylococcus aureus,Indus,Indus_S04,cheese,False,11,3,0.0,1080.0,3.13,-0.01,static,True,False,False,True,
+Indus_S06,export_201.xlsx,Staphylococcus aureus,Indus,Indus_S06,cheese,False,13,2,0.0,1080.0,3.13,-0.01,static,True,False,False,True,
+Indus_S16,export_201.xlsx,Staphylococcus aureus,Indus,Indus_S16,cheese,False,20,1,0.0,1440.0,4.2,1.18,static,True,True,False,True,
+Indus_S18,export_201.xlsx,Staphylococcus aureus,Indus,Indus_S18,cheese,False,19,2,0.0,1440.0,3.54,-0.01,static,True,True,False,True,
+Indus_S28,export_202.xlsx,Staphylococcus aureus,Indus,Indus_S28,cheese,False,14,7,0.0,1440.0,2.87,-0.01,static,True,True,False,True,
+Indus_S30,export_202.xlsx,Staphylococcus aureus,Indus,Indus_S30,cheese,False,19,2,0.0,1440.0,2.65,1.18,static,True,True,False,True,
+LGP0005,export_208.xlsx,Staphylococcus aureus,LGP,LGP0005,Grana Padano from milk to curd,False,9,5,0.0,46.8,2.56,-0.01,series,True,True,False,True,
+LGP0017,export_208.xlsx,Staphylococcus aureus,LGP,LGP0017,Grana Padano from milk to curd,False,9,5,0.0,46.0,2.48,-0.01,series,True,True,False,True,
+LGP0030,export_208.xlsx,Staphylococcus aureus,LGP,LGP0030,Grana Padano from milk to curd,False,9,5,0.0,45.5,1.95,-0.01,series,True,True,False,True,
+LGP0044,export_208.xlsx,Staphylococcus aureus,LGP,LGP0044,Grana Padano from milk to curd,False,20,4,0.0,44.9,7.02,-0.01,series,True,True,False,True,
+PF01k_1_6,export_210.xlsx,Staphylococcus aureus,PF,PF01k_1,Pecorino di Farindola,True,13,12,0.0,3598.5,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PF02k_1_6,export_210.xlsx,Staphylococcus aureus,PF,PF02k_1,Pecorino di Farindola,True,13,13,0.0,3598.5,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PR04k_1_6,export_210.xlsx,Staphylococcus aureus,PR,PR04k_1,provola,False,7,6,0.0,1464.0,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PR04k_2_6,export_210.xlsx,Staphylococcus aureus,PR,PR04k_2,provola,False,7,7,0.0,1464.0,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PR04k_3_6,export_210.xlsx,Staphylococcus aureus,PR,PR04k_3,provola,False,7,7,0.0,1464.0,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PR05k_1_6,export_211.xlsx,Staphylococcus aureus,PR,PR05k_1,provola,False,7,6,0.0,1464.0,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PR05k_2_6,export_211.xlsx,Staphylococcus aureus,PR,PR05k_2,provola,False,7,5,0.0,1464.0,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PR05k_3_6,export_211.xlsx,Staphylococcus aureus,PR,PR05k_3,provola,False,7,5,0.0,1464.0,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PR06k_1_6,export_211.xlsx,Staphylococcus aureus,PR,PR06k_1,provola,False,6,4,0.0,718.5,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PR06k_2_6,export_211.xlsx,Staphylococcus aureus,PR,PR06k_2,provola,False,6,4,0.0,718.5,-0.01,1.47,missing,True,True,True,False,no temperature profile
+PR06k_3_6,export_211.xlsx,Staphylococcus aureus,PR,PR06k_3,provola,False,6,5,0.0,718.5,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PR07k_1_6,export_211.xlsx,Staphylococcus aureus,PR,PR07k_1,provola,False,5,3,0.0,503.0,-0.01,2.68,missing,True,True,True,False,no temperature profile
+PR07k_2_6,export_211.xlsx,Staphylococcus aureus,PR,PR07k_2,provola,False,5,3,0.0,503.0,-0.01,2.47,missing,True,True,True,False,no temperature profile
+PR07k_3_6,export_211.xlsx,Staphylococcus aureus,PR,PR07k_3,provola,False,5,4,0.0,503.0,-0.01,-0.01,missing,True,True,True,False,no temperature profile
+PeSi_PA-1_L1_6,export_210.xlsx,Staphylococcus aureus,PeSi,PeSi_PA-1_L1,Pecorino siciliano goat cheese,False,12,11,0.0,1838.0,-0.01,-0.01,series,True,False,True,True,
+PeSi_PA-1_L2_6,export_210.xlsx,Staphylococcus aureus,PeSi,PeSi_PA-1_L2,Pecorino siciliano goat cheese,False,12,6,0.0,1680.0,-0.01,-0.01,series,True,False,True,True,
+PeSi_PA-1_L3_6,export_210.xlsx,Staphylococcus aureus,PeSi,PeSi_PA-1_L3,Pecorino siciliano goat cheese,False,7,5,0.0,840.0,3.11,-0.01,series,True,False,True,True,
+PecFiPZ-4_1_6,export_209.xlsx,Staphylococcus aureus,PecFiPZ,PecFiPZ-4_1,Pecorino di filiano cheese,True,8,4,0.0,1680.0,-0.01,-0.01,series,True,True,True,True,
+PecFiPZ-5_1_6,export_210.xlsx,Staphylococcus aureus,PecFiPZ,PecFiPZ-5_1,Pecorino di filiano cheese,True,8,6,0.0,1680.0,4.08,-0.01,series,True,True,True,True,
+PecFiPZ-5_2_6,export_210.xlsx,Staphylococcus aureus,PecFiPZ,PecFiPZ-5_2,Pecorino di filiano cheese,True,8,6,0.0,1680.0,3.34,-0.01,series,True,True,True,True,
+PecFiPZ-5_3_6,export_210.xlsx,Staphylococcus aureus,PecFiPZ,PecFiPZ-5_3,Pecorino di filiano cheese,True,8,3,0.0,1680.0,3.45,-0.01,series,True,True,True,True,
+PecFiPZ-5_4_6,export_210.xlsx,Staphylococcus aureus,PecFiPZ,PecFiPZ-5_4,Pecorino di filiano cheese,True,8,5,0.0,1680.0,4.29,-0.01,series,True,True,True,True,
+PecFiPZ-5_5_6,export_210.xlsx,Staphylococcus aureus,PecFiPZ,PecFiPZ-5_5,Pecorino di filiano cheese,True,8,6,0.0,1680.0,4.66,-0.01,series,True,True,True,True,
+Rav_Sa_02,export_211.xlsx,Staphylococcus aureus,Rav,Rav_Sa,Raviggiolo fresh cheese,True,8,0,0.0,168.0,9.19,9.3,series,True,False,True,True,
+RoVeAT1_A_6,export_211.xlsx,Staphylococcus aureus,RoVeAT,RoVeAT1_A,Robiola di Roccaverano cheese,True,7,0,0.0,336.0,2.67,3.34,series,True,False,True,True,
+RoVeAT1_B_6,export_211.xlsx,Staphylococcus aureus,RoVeAT,RoVeAT1_B,Robiola di Roccaverano cheese,True,7,0,0.0,336.0,3.0,2.0,series,True,True,True,True,
+RoVeAT1_C_6,export_211.xlsx,Staphylococcus aureus,RoVeAT,RoVeAT1_C,Robiola di Roccaverano cheese,True,6,2,0.0,384.0,-0.01,3.23,series,True,True,True,True,
+RoVeAT1_D_6,export_211.xlsx,Staphylococcus aureus,RoVeAT,RoVeAT1_D,Robiola di Roccaverano cheese,True,6,2,0.0,312.0,4.46,-0.01,series,True,False,True,True,
+RoVeAT1_E_6,export_211.xlsx,Staphylococcus aureus,RoVeAT,RoVeAT1_E,Robiola di Roccaverano cheese,True,6,1,0.0,360.0,2.95,-0.01,series,True,False,True,True,
+RoVeAT2_A_6,export_211.xlsx,Staphylococcus aureus,RoVeAT,RoVeAT2_A,Robiola di Roccaverano cheese,True,7,0,0.0,336.0,3.2,2.6,series,True,False,True,True,
+RoVeAT2_B_6,export_212.xlsx,Staphylococcus aureus,RoVeAT,RoVeAT2_B,Robiola di Roccaverano cheese,True,7,3,0.0,336.0,-0.01,-0.01,series,True,True,True,True,
+RoVeAT2_C_6,export_212.xlsx,Staphylococcus aureus,RoVeAT,RoVeAT2_C,Robiola di Roccaverano cheese,True,5,1,0.0,384.0,-0.01,3.08,series,True,True,True,True,
+RoVeAT2_D_6,export_212.xlsx,Staphylococcus aureus,RoVeAT,RoVeAT2_D,Robiola di Roccaverano cheese,True,6,1,0.0,312.0,-0.01,2.0,series,True,True,True,True,
+RoVeAT3_A_6,export_212.xlsx,Staphylococcus aureus,RoVeAT,RoVeAT3_A,Robiola di Roccaverano cheese,True,7,4,0.0,336.0,3.32,-0.01,series,True,True,True,True,
+RoVeAT3_C_6,export_212.xlsx,Staphylococcus aureus,RoVeAT,RoVeAT3_C,Robiola di Roccaverano cheese,True,6,5,0.0,384.0,-0.01,-0.01,series,True,False,True,True,
+Sa_LRcheese_R1,export_215.xlsx,Staphylococcus aureus,Sa,Sa_LRcheese_R1,Formai de mut cheese,True,14,0,0.0,3168.0,4.34,4.04,series,True,True,False,True,
+Sa_LRcheese_R2,export_215.xlsx,Staphylococcus aureus,Sa,Sa_LRcheese_R2,Formai de mut cheese,True,14,0,0.0,3168.0,4.36,3.17,series,True,True,False,True,
+Sa_NI_SRcheese_R1,export_215.xlsx,Staphylococcus aureus,Sa,Sa_NI_SRcheese_R1,Stracchino valsassina cheese,True,12,0,0.0,1992.0,2.2,6.81,series,True,True,False,True,
+Sa_NI_SRcheese_R2,export_215.xlsx,Staphylococcus aureus,Sa,Sa_NI_SRcheese_R2,Stracchino valsassina cheese,True,12,0,0.0,1992.0,2.0,6.34,series,True,True,False,True,
+Sa_SRcheese_R1,export_215.xlsx,Staphylococcus aureus,Sa,Sa_SRcheese_R1,Stracchino valsassina cheese,True,13,0,0.0,1992.0,5.54,5.96,series,True,True,False,True,
+Sa_SRcheese_R2,export_215.xlsx,Staphylococcus aureus,Sa,Sa_SRcheese_R2,Stracchino valsassina cheese,True,13,0,0.0,1992.0,5.47,5.74,series,True,True,False,True,
+Sa_SRcheese_R3,export_215.xlsx,Staphylococcus aureus,Sa,Sa_SRcheese_R3,Stracchino valsassina cheese,True,13,0,0.0,1992.0,5.36,5.95,series,True,True,False,True,
+Sa_goatcheese_T1_R1,export_215.xlsx,Staphylococcus aureus,Sa,Sa_goatcheese_T1_R1,Formagella di capra cheese,True,8,6,0.0,720.0,0.01,0.01,series,True,False,False,True,
+Sa_goatcheese_T1_R2,export_215.xlsx,Staphylococcus aureus,Sa,Sa_goatcheese_T1_R2,Formagella di capra cheese,True,8,5,0.0,720.0,0.01,0.01,series,True,False,False,True,
+Sa_goatcheese_T1_R3,export_215.xlsx,Staphylococcus aureus,Sa,Sa_goatcheese_T1_R3,Formagella di capra cheese,True,8,5,0.0,720.0,0.01,0.01,series,True,False,False,True,
+Sa_goatcheese_T2_R1,export_215.xlsx,Staphylococcus aureus,Sa,Sa_goatcheese_T2_R1,Formagella di capra cheese,True,8,2,0.0,720.0,3.25,4.25,series,True,False,False,True,
+Sa_goatcheese_T2_R2,export_215.xlsx,Staphylococcus aureus,Sa,Sa_goatcheese_T2_R2,Formagella di capra cheese,True,8,1,0.0,720.0,3.17,4.0,series,True,False,False,True,
+Sa_goatcheese_T2_R3,export_215.xlsx,Staphylococcus aureus,Sa,Sa_goatcheese_T2_R3,Formagella di capra cheese,True,8,2,0.0,720.0,3.11,4.41,series,True,False,False,True,
+Sa_goatcheese_T3_R1,export_215.xlsx,Staphylococcus aureus,Sa,Sa_goatcheese_T3_R1,Formagella di capra cheese,True,8,6,0.0,720.0,0.01,2.99,series,True,False,False,True,
+Sa_goatcheese_T3_R2,export_215.xlsx,Staphylococcus aureus,Sa,Sa_goatcheese_T3_R2,Formagella di capra cheese,True,8,4,0.0,720.0,0.01,0.01,series,True,False,False,True,
+Sa_goatcheese_T3_R3,export_215.xlsx,Staphylococcus aureus,Sa,Sa_goatcheese_T3_R3,Formagella di capra cheese,True,8,5,0.0,720.0,0.01,0.01,series,True,False,False,True,
+Si01K_Rom_6,export_212.xlsx,Staphylococcus aureus,Si,Si01K_Rom,Silter Cheese,False,13,0,0.0,4580.0,1.48,3.24,series,True,True,True,True,
+Si02K_Bar_6,export_212.xlsx,Staphylococcus aureus,Si,Si02K_Bar,Silter Cheese,False,13,7,0.0,4579.75,-0.01,-0.01,series,True,True,True,True,
+Si03K_Bac_6,export_212.xlsx,Staphylococcus aureus,Si,Si03K_Bac,Silter Cheese,False,13,5,0.0,4539.0,1.7,-0.01,series,True,False,True,True,
+Si04K_Spa_6,export_212.xlsx,Staphylococcus aureus,Si,Si04K_Spa,Silter Cheese,False,13,12,0.0,4419.0,-0.01,-0.01,series,True,True,True,True,
+Si05K_Bez_6,export_212.xlsx,Staphylococcus aureus,Si,Si05K_Bez,Silter Cheese,False,13,6,0.0,4416.5,-0.01,-0.01,series,True,True,True,True,
+Si06K_Bon_6,export_212.xlsx,Staphylococcus aureus,Si,Si06K_Bon,Silter Cheese,False,13,9,0.0,4075.17,-0.01,-0.01,series,True,True,True,True,
+Si07K_Bar_6,export_212.xlsx,Staphylococcus aureus,Si,Si07K_Bar,Silter Cheese,False,13,11,0.0,4340.0,2.49,-0.01,series,True,True,True,True,
+Si08K_Spa_6,export_212.xlsx,Staphylococcus aureus,Si,Si08K_Spa,Silter Cheese,False,13,12,0.0,4218.5,-0.01,-0.01,series,True,True,True,True,
+Si09K_Bac_6,export_212.xlsx,Staphylococcus aureus,Si,Si09K_Bac,Silter Cheese,False,13,7,0.0,4179.0,2.45,-0.01,series,True,True,True,True,
+Si10K_Bon_6,export_212.xlsx,Staphylococcus aureus,Si,Si10K_Bon,Silter Cheese,False,13,10,0.0,4075.33,-0.01,-0.01,series,True,True,True,True,
+Si11K_Bez_6,export_212.xlsx,Staphylococcus aureus,Si,Si11K_Bez,Silter Cheese,False,12,9,0.0,3913.33,2.49,-0.01,series,True,True,True,True,
+Si12K_Bac_6,export_213.xlsx,Staphylococcus aureus,Si,Si12K_Bac,Silter Cheese,False,13,1,0.0,4587.0,2.89,-0.01,series,True,True,True,True,
+Si13K_Bez_6,export_213.xlsx,Staphylococcus aureus,Si,Si13K_Bez,Silter Cheese,False,13,4,0.0,4515.0,2.9,-0.01,series,True,True,True,True,
+Si14K_Spa_6,export_213.xlsx,Staphylococcus aureus,Si,Si14K_Spa,Silter Cheese,False,12,12,0.0,4179.0,-0.01,-0.01,series,True,True,True,False,no detected count
+Si15K_Bon_6,export_213.xlsx,Staphylococcus aureus,Si,Si15K_Bon,Silter Cheese,False,12,9,0.0,4344.75,1.95,-0.01,series,True,True,True,True,
+Si16K_Bar_6,export_213.xlsx,Staphylococcus aureus,Si,Si16K_Bar,Silter Cheese,False,13,11,0.0,4488.0,-0.01,-0.01,series,True,False,True,True,
+Si17K_Rom_6,export_213.xlsx,Staphylococcus aureus,Si,Si17K_Rom,Silter Cheese,False,13,7,0.0,4412.5,-0.01,-0.01,series,True,True,True,True,
+Si18K_Bac_6,export_213.xlsx,Staphylococcus aureus,Si,Si18K_Bac,Silter Cheese,False,13,7,0.0,4275.0,1.3,-0.01,series,True,True,True,True,
+Si19K_Spa_6,export_213.xlsx,Staphylococcus aureus,Si,Si19K_Spa,Silter Cheese,False,13,13,0.0,4180.0,-0.01,-0.01,series,True,True,True,False,no detected count
+Si20K_Bez_6,export_213.xlsx,Staphylococcus aureus,Si,Si20K_Bez,Silter Cheese,False,13,11,0.0,5016.75,-0.01,-0.01,series,True,True,True,True,
+Si21K_Bon_6,export_213.xlsx,Staphylococcus aureus,Si,Si21K_Bon,Silter Cheese,False,13,12,0.0,4555.25,-0.01,-0.01,series,True,False,True,True,
+Si22K_Bar_6,export_213.xlsx,Staphylococcus aureus,Si,Si22K_Bar,Silter Cheese,False,13,12,0.0,4844.0,1.0,-0.01,series,True,True,True,True,
+VT01k_1_6,export_214.xlsx,Staphylococcus aureus,VT,VT01k_1,Fomagella Val Trompia cheese,True,9,5,1.0,600.0,3.34,-0.01,series,True,False,True,True,
+VT01k_2_6,export_214.xlsx,Staphylococcus aureus,VT,VT01k_2,Fomagella Val Trompia cheese,True,10,10,0.0,600.0,-0.01,-0.01,series,True,True,True,False,no detected count
+VT01k_3_6,export_214.xlsx,Staphylococcus aureus,VT,VT01k_3,Fomagella Val Trompia cheese,True,10,8,0.0,600.0,-0.01,-0.01,series,True,False,True,True,
+VT02k_1_6,export_214.xlsx,Staphylococcus aureus,VT,VT02k_1,Fomagella Val Trompia cheese,True,9,9,0.0,432.0,-0.01,-0.01,series,True,False,True,False,no detected count
+VT02k_2_6,export_214.xlsx,Staphylococcus aureus,VT,VT02k_2,Fomagella Val Trompia cheese,True,9,9,0.0,744.0,-0.01,-0.01,series,True,False,True,False,no detected count
+VT02k_3_6,export_214.xlsx,Staphylococcus aureus,VT,VT02k_3,Fomagella Val Trompia cheese,True,10,7,0.0,600.0,1.0,-0.01,series,True,False,True,True,
+VT03k_1_6,export_214.xlsx,Staphylococcus aureus,VT,VT03k_1,Fomagella Val Trompia cheese,True,10,10,0.0,600.0,-0.01,-0.01,series,True,False,True,False,no detected count
+VT03k_2_6,export_214.xlsx,Staphylococcus aureus,VT,VT03k_2,Fomagella Val Trompia cheese,True,9,9,0.0,600.0,-0.01,-0.01,series,True,False,True,False,no detected count
+VT03k_3_6,export_214.xlsx,Staphylococcus aureus,VT,VT03k_3,Fomagella Val Trompia cheese,True,10,10,0.0,600.0,-0.01,-0.01,series,True,True,True,False,no detected count
+VT04k_1_6,export_214.xlsx,Staphylococcus aureus,VT,VT04k_1,Fomagella Val Trompia cheese,True,10,10,0.0,600.0,-0.01,-0.01,series,True,False,True,False,no detected count
+VT04k_2_6,export_214.xlsx,Staphylococcus aureus,VT,VT04k_2,Fomagella Val Trompia cheese,True,9,9,0.0,600.0,-0.01,-0.01,series,True,False,True,False,no detected count
+VT04k_3_6,export_214.xlsx,Staphylococcus aureus,VT,VT04k_3,Fomagella Val Trompia cheese,True,10,9,0.0,600.0,-0.01,-0.01,series,True,False,True,True,
+VT05k_1_6,export_214.xlsx,Staphylococcus aureus,VT,VT05k_1,Fomagella Val Trompia cheese,True,9,2,0.0,600.0,2.62,-0.01,series,True,False,True,True,
+VT05k_2_6,export_214.xlsx,Staphylococcus aureus,VT,VT05k_2,Fomagella Val Trompia cheese,True,9,0,0.0,600.0,4.0,5.21,series,True,False,True,True,
+VT05k_3_6,export_214.xlsx,Staphylococcus aureus,VT,VT05k_3,Fomagella Val Trompia cheese,True,10,0,0.0,600.0,2.73,1.47,series,True,True,True,True,
+VT06k_1_6,export_214.xlsx,Staphylococcus aureus,VT,VT06k_1,Fomagella Val Trompia cheese,True,9,6,0.0,576.0,-0.01,-0.01,series,True,True,True,True,
+VT06k_2_6,export_214.xlsx,Staphylococcus aureus,VT,VT06k_2,Fomagella Val Trompia cheese,True,10,10,0.0,600.0,-0.01,-0.01,series,True,False,True,False,no detected count
+VT06k_3_6,export_214.xlsx,Staphylococcus aureus,VT,VT06k_3,Fomagella Val Trompia cheese,True,10,10,0.0,1728.0,-0.01,-0.01,series,True,True,True,False,no detected count
+VT07k_1_6,export_214.xlsx,Staphylococcus aureus,VT,VT07k_1,Fomagella Val Trompia cheese,True,8,1,0.0,576.0,2.99,2.77,series,True,False,True,True,
+VT07k_2_6,export_214.xlsx,Staphylococcus aureus,VT,VT07k_2,Fomagella Val Trompia cheese,True,10,1,0.0,600.0,3.25,1.95,series,True,False,True,True,
+VT07k_3_6,export_215.xlsx,Staphylococcus aureus,VT,VT07k_3,Fomagella Val Trompia cheese,True,10,1,0.0,600.0,2.77,-0.01,series,True,False,True,True,
+beta1_5,export_203.xlsx,Staphylococcus aureus,beta,beta1,Taleggio bergamasco cheese,False,7,7,0.0,938.0,-0.01,-0.01,series,True,True,True,False,no detected count
+beta2_5,export_203.xlsx,Staphylococcus aureus,beta,beta2,Taleggio bergamasco cheese,False,7,7,0.0,962.0,-0.01,-0.01,series,True,True,True,False,no detected count
+beta3_5,export_203.xlsx,Staphylococcus aureus,beta,beta3,Taleggio bergamasco cheese,False,7,6,0.0,962.0,-0.01,2.0,series,True,True,True,False,no observation after first detected count
+beta4_5,export_203.xlsx,Staphylococcus aureus,beta,beta4,Taleggio bergamasco cheese,False,7,7,0.0,1010.0,-0.01,-0.01,series,True,True,True,False,no detected count
+betb1_5,export_203.xlsx,Staphylococcus aureus,betb,betb1,Taleggio bergamasco cheese,False,7,2,0.0,1058.0,3.0,2.6,series,True,False,True,True,
+betb2_5,export_203.xlsx,Staphylococcus aureus,betb,betb2,Taleggio bergamasco cheese,False,7,1,0.0,962.0,3.0,-0.01,series,True,True,True,True,
+betb3_5,export_203.xlsx,Staphylococcus aureus,betb,betb3,Taleggio bergamasco cheese,False,7,2,0.0,962.0,3.9,4.04,series,True,True,True,True,
+betb4_5,export_203.xlsx,Staphylococcus aureus,betb,betb4,Taleggio bergamasco cheese,False,6,4,0.0,985.75,-0.01,2.0,series,True,True,True,True,
+betc1_5,export_203.xlsx,Staphylococcus aureus,betc,betc1,Taleggio bergamasco cheese,False,7,7,0.0,985.75,-0.01,-0.01,series,True,True,True,False,no detected count
+betc2_5,export_203.xlsx,Staphylococcus aureus,betc,betc2,Taleggio bergamasco cheese,False,7,7,0.0,961.75,-0.01,-0.01,series,True,True,True,False,no detected count
+betc3_5,export_203.xlsx,Staphylococcus aureus,betc,betc3,Taleggio bergamasco cheese,False,7,7,0.0,985.75,-0.01,-0.01,series,True,True,True,False,no detected count
+betc4_5,export_203.xlsx,Staphylococcus aureus,betc,betc4,Taleggio bergamasco cheese,False,8,7,0.0,986.5,2.3,-0.01,series,True,True,True,True,
+capoa01_6,export_204.xlsx,Staphylococcus aureus,capoa,capoa01,Cacio del Po cheese,False,12,11,0.0,1632.83,1.4,-0.01,series,True,True,True,True,
+capoa02_6,export_204.xlsx,Staphylococcus aureus,capoa,capoa02,Cacio del Po cheese,False,12,11,0.0,1657.5,1.81,-0.01,series,True,True,True,True,
+capoa03_6,export_204.xlsx,Staphylococcus aureus,capoa,capoa03,Cacio del Po cheese,False,12,10,0.0,1632.83,-0.01,-0.01,series,True,True,True,True,
+capra01_5,export_204.xlsx,Staphylococcus aureus,capra,capra01,Capreggio bergamasco cheese,False,6,3,0.0,986.42,3.0,-0.01,series,True,True,True,True,
+caprb01_5,export_204.xlsx,Staphylococcus aureus,caprb,caprb01,Capreggio bergamasco cheese,False,7,0,0.0,818.5,2.48,5.79,series,True,True,True,True,
+caprb02_5,export_204.xlsx,Staphylococcus aureus,caprb,caprb02,Capreggio bergamasco cheese,False,6,0,0.0,986.42,2.78,4.3,series,True,False,True,True,
+cavpu-FG-5_1_6,export_204.xlsx,Staphylococcus aureus,cavpu,cavpu-FG-5_1,Caciocavallo Silano cheese,False,7,6,0.0,1512.0,4.32,-0.01,series,True,True,True,True,
+cavpu-FG-5_2_6,export_204.xlsx,Staphylococcus aureus,cavpu,cavpu-FG-5_2,Caciocavallo Silano cheese,False,8,7,0.0,1512.0,4.44,-0.01,series,True,True,True,True,
+cavpu-FG-5_3_6,export_205.xlsx,Staphylococcus aureus,cavpu,cavpu-FG-5_3,Caciocavallo Silano cheese,False,8,1,0.0,1512.0,3.6,-0.01,series,True,True,True,True,
+cavpu-FG-5_4_6,export_205.xlsx,Staphylococcus aureus,cavpu,cavpu-FG-5_4,Caciocavallo Silano cheese,False,8,7,0.0,1512.0,2.88,-0.01,series,True,True,True,True,
+cavpu-FG-5_5_6,export_205.xlsx,Staphylococcus aureus,cavpu,cavpu-FG-5_5,Caciocavallo Silano cheese,False,8,7,0.0,1512.0,4.02,-0.01,series,True,True,True,True,
+cosacA1_6,export_206.xlsx,Staphylococcus aureus,cosacA,cosacA1,Cosacaveddu cheese,False,9,6,0.0,1250.0,3.45,-0.01,series,True,False,True,True,
+cosacB1_6,export_206.xlsx,Staphylococcus aureus,cosacB,cosacB1,Cosacaveddu cheese,False,10,6,0.0,1202.0,2.56,-0.01,series,False,True,True,True,
+crrma02_6,export_206.xlsx,Staphylococcus aureus,crrma,crrma02,Crema di Roma cheese,False,9,9,0.0,1200.5,-0.01,-0.01,series,True,False,True,False,no detected count
+crrma03_6,export_206.xlsx,Staphylococcus aureus,crrma,crrma03,Crema di Roma cheese,False,8,0,6.75,1346.25,4.08,3.0,series,True,True,True,True,
+fosA1_3,export_207.xlsx,Staphylococcus aureus,fosA,fosA1,Formaggio di fossa cheese,False,8,8,0.17,3624.17,-0.01,-0.01,series,True,True,True,False,no detected count
+fosA2_3,export_207.xlsx,Staphylococcus aureus,fosA,fosA2,Formaggio di fossa cheese,False,8,7,0.17,3624.17,-0.01,-0.01,series,True,True,True,True,
+fosB1_3,export_207.xlsx,Staphylococcus aureus,fosB,fosB1,Formaggio di fossa cheese,False,8,8,0.5,3624.5,-0.01,-0.01,series,True,True,True,False,no detected count
+fosB2_3,export_208.xlsx,Staphylococcus aureus,fosB,fosB2,Formaggio di fossa cheese,False,8,8,0.5,3624.5,-0.01,-0.01,series,True,True,True,False,no detected count
+fosB3_3,export_208.xlsx,Staphylococcus aureus,fosB,fosB3,Formaggio di fossa cheese,False,8,8,0.5,3624.5,-0.01,-0.01,series,True,True,True,False,no detected count
+fosC3_3,export_208.xlsx,Staphylococcus aureus,fosC,fosC3,Formaggio di fossa cheese,False,8,8,0.0,3624.0,-0.01,-0.01,series,True,True,True,False,no detected count
+fosD2_3,export_208.xlsx,Staphylococcus aureus,fosD,fosD2,Formaggio di fossa cheese,False,8,8,0.0,3624.0,-0.01,-0.01,series,True,True,True,False,no detected count
+fosD3_3,export_208.xlsx,Staphylococcus aureus,fosD,fosD3,Formaggio di fossa cheese,False,8,8,0.0,3624.0,-0.01,-0.01,series,True,True,True,False,no detected count
+pa013b_6,export_208.xlsx,Staphylococcus aureus,pa,pa013b,Vastedda cheese,False,5,2,0.0,13.13,-0.01,3.65,series,True,False,True,True,
+pa014c_6,export_208.xlsx,Staphylococcus aureus,pa,pa014c,Vastedda cheese,False,5,0,0.0,53.27,3.51,2.7,series,True,False,True,True,
+pa015e_6,export_209.xlsx,Staphylococcus aureus,pa,pa015e,Vastedda cheese,False,5,2,0.0,28.62,-0.01,-0.01,series,True,True,True,True,
+pa016c_6,export_209.xlsx,Staphylococcus aureus,pa,pa016c,Vastedda cheese,False,5,4,0.0,27.75,4.81,-0.01,series,True,True,True,True,
+pa016d_6,export_209.xlsx,Staphylococcus aureus,pa,pa016d,Vastedda cheese,False,5,2,0.0,26.98,2.7,-0.01,series,True,False,True,True,
+pa016e_6,export_209.xlsx,Staphylococcus aureus,pa,pa016e,Vastedda cheese,False,5,0,0.0,26.75,5.3,3.41,series,True,True,True,True,
+pa017a_6,export_209.xlsx,Staphylococcus aureus,pa,pa017a,Vastedda cheese,False,5,3,0.0,30.0,-0.01,-0.01,series,True,False,True,True,
+pa017b_6,export_209.xlsx,Staphylococcus aureus,pa,pa017b,Vastedda cheese,False,5,0,0.0,101.75,4.0,4.53,series,True,False,True,True,
+pa017c_6,export_209.xlsx,Staphylococcus aureus,pa,pa017c,Vastedda cheese,False,5,2,0.0,29.78,3.38,-0.01,series,True,False,True,True,
+pa018b_6,export_209.xlsx,Staphylococcus aureus,pa,pa018b,Vastedda cheese,False,5,2,0.0,38.45,3.6,-0.01,series,True,False,True,True,
+pa018c_6,export_209.xlsx,Staphylococcus aureus,pa,pa018c,Vastedda cheese,False,5,2,0.0,40.47,4.04,-0.01,series,True,False,True,True,
+peboa02_6,export_209.xlsx,Staphylococcus aureus,peboa,peboa02,Pecorino del Viterbese (lago di Bolsena) cheese,False,10,10,0.0,1199.67,-0.01,-0.01,series,True,False,True,False,no detected count
+peboa04_6,export_209.xlsx,Staphylococcus aureus,peboa,peboa04,Pecorino del Viterbese (lago di Bolsena) cheese,False,10,10,0.0,1344.75,-0.01,-0.01,series,True,True,True,False,no detected count
+pemna02_6,export_210.xlsx,Staphylococcus aureus,pemna,pemna02,Pecorino del Viterbese (Martano Nero) cheese,False,10,6,0.0,1344.0,-0.01,-0.01,series,True,True,True,True,
+piatSOa1_6,export_210.xlsx,Staphylococcus aureus,piatSOa,piatSOa1,Piattone cheese,False,10,10,0.0,696.42,-0.01,-0.01,series,True,False,True,False,no detected count
+ragA1_6,export_211.xlsx,Staphylococcus aureus,ragA,ragA1,Ragusano cheese,False,10,6,0.0,1370.0,3.4,-0.01,series,False,False,True,True,
+robla_01_6,export_211.xlsx,Staphylococcus aureus,robla,robla_01,Robiola lombarda cheese,False,9,0,0.0,1438.5,4.0,3.48,series,True,True,True,True,
+robla_02_6,export_211.xlsx,Staphylococcus aureus,robla,robla_02,Robiola lombarda cheese,False,9,2,0.0,1438.25,2.78,2.38,series,True,True,True,True,
+robla_03_6,export_211.xlsx,Staphylococcus aureus,robla,robla_03,Robiola lombarda cheese,False,9,7,0.0,1438.5,2.48,-0.01,series,True,True,True,True,
+scima03_6,export_212.xlsx,Staphylococcus aureus,scima,scima03,Scimudin cheese,False,10,10,0.0,386.16,-0.01,-0.01,series,True,False,True,False,no detected count

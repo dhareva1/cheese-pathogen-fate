@@ -9,6 +9,7 @@ from cheese_fate.curation import (
     build_observations,
     flag_censoring,
     ph_rebound,
+    record_manifest,
 )
 
 
@@ -127,6 +128,25 @@ def test_build_observations_links_same_batch_lab(export):
     assert obs["lab_log_count"].tolist() == pytest.approx([6.0, 7.2, 8.4, 8.45, 8.5])
     assert obs["lab_log_count_interpolated"].tolist() == [False, True, False, True, False]
     assert obs["aw"].isna().all()
+
+
+def test_record_manifest_traces_curves_to_export_files(export):
+    obs = build_observations(export, ["Escherichia coli"], min_points=5)
+    excluded = pd.DataFrame([{"record_id": "Bat1_2", "reason": "no temperature profile"}])
+
+    manifest = record_manifest(obs, export, excluded).set_index("record_id")
+    row = manifest.loc["Bat1_2"]
+    # The record is in both workbooks; the first one is reported.
+    assert row["export_file"] == "export_001.xlsx"
+    assert (row["n_counts"], row["first_time_h"], row["last_time_h"]) == (5, 0, 40)
+    assert (row["first_log_count"], row["last_log_count"]) == (3.0, 2.5)
+    assert row["has_ph"] and row["has_same_batch_lab"] and not row["has_aw"]
+    assert not row["analysed"]
+    assert row["exclusion_reason"] == "no temperature profile"
+
+    analysed = record_manifest(obs, export, excluded.iloc[:0]).set_index("record_id")
+    assert analysed.loc["Bat1_2", "analysed"]
+    assert analysed.loc["Bat1_2", "exclusion_reason"] == ""
 
 
 def test_build_observations_applies_min_points(export):

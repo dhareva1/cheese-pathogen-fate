@@ -208,3 +208,39 @@ def audit(export: ComBaseExport, min_points: int = 5) -> pd.DataFrame:
         median_duration_h=("duration_h", "median"),
     )
     return summary.sort_values("curves", ascending=False)
+
+
+def record_manifest(
+    observations: pd.DataFrame, export: ComBaseExport, excluded: pd.DataFrame
+) -> pd.DataFrame:
+    """Return one row per curve so every curve can be traced back to its ComBase record.
+
+    ``record_id`` is the ComBase Record ID and ``export_file`` the downloaded workbook that
+    holds it. First and last counts are the values as exported (``-0.01`` means not detected).
+    ``excluded`` is the ``record_id, reason`` table from
+    :func:`cheese_fate.mechanistic.curves_from_observations`; curves not in it are analysed.
+    """
+    ordered = observations.sort_values(["record_id", "time_h"], kind="stable")
+    by_record = ordered.groupby("record_id", sort=True)
+    data = by_record.agg(
+        organism=("organism", "first"),
+        source_id=("source_id", "first"),
+        batch_id=("batch_id", "first"),
+        food=("food", "first"),
+        raw_milk=("raw_milk", "first"),
+        n_counts=("time_h", "size"),
+        n_not_detected=("censored", "sum"),
+        first_time_h=("time_h", "first"),
+        last_time_h=("time_h", "last"),
+        first_log_count=("log_count_raw", "first"),
+        last_log_count=("log_count_raw", "last"),
+        temperature_origin=("temperature_origin", "first"),
+        has_ph=("ph", lambda values: values.notna().any()),
+        has_aw=("aw", lambda values: values.notna().any()),
+        has_same_batch_lab=("lab_log_count", lambda values: values.notna().any()),
+    )
+    data.insert(0, "export_file", export.records.set_index("record_id")["export_file"])
+    reasons = excluded.set_index("record_id")["reason"].reindex(data.index)
+    data["analysed"] = reasons.isna()
+    data["exclusion_reason"] = reasons.fillna("")
+    return data.reset_index()
