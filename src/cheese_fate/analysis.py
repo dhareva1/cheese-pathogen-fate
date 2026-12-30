@@ -7,7 +7,8 @@
 - :func:`ph_attribution`, :func:`rebound_test`: the pre-registered deacidification test on
   out-of-fold SHAP values (RQ4).
 - :func:`cross_conformal`, :func:`time_to_safe`: record-level conformal bands and the ripening
-  time to a target level (RQ5).
+  time to a target level (RQ5); :func:`source_conformal`: the same bands calibrated on
+  source-level scores (sensitivity analysis).
 """
 
 from __future__ import annotations
@@ -212,6 +213,31 @@ def cross_conformal(predictions: pd.DataFrame, alpha: float = 0.1, one_sided: bo
         q = conformal_halfwidth(calibration.to_numpy(), alpha)
         held_out = scores[fold_of == fold]
         rows.append(pd.DataFrame({"record_id": held_out.index, "fold": fold,
+                                  "score": held_out.to_numpy(), "q": q,
+                                  "covered": held_out.to_numpy() <= q}))
+    return pd.concat(rows, ignore_index=True)
+
+
+def source_conformal(predictions: pd.DataFrame, alpha: float = 0.1, one_sided: bool = False,
+                     after_h: float | None = None) -> pd.DataFrame:
+    """Cross-conformal bands calibrated on one score per source instead of per record.
+
+    A source's score is the largest record score among its curves, and the half-width for a
+    held-out fold is the conformal quantile of the other folds' source scores. Under
+    exchangeability of sources, the band then covers every curve of a new source with
+    probability at least ``1 - alpha``. Returns one row per record, as :func:`cross_conformal`,
+    with its ``source_id``; ``covered`` refers to the record.
+    """
+    scores = record_scores(predictions, one_sided, after_h)
+    meta = predictions.groupby("record_id")[["fold", "source_id"]].first()
+    source_scores = scores.groupby(meta["source_id"]).max()
+    source_fold = meta.groupby("source_id")["fold"].first()
+    rows = []
+    for fold in sorted(source_fold.unique()):
+        q = conformal_halfwidth(source_scores[source_fold != fold].to_numpy(), alpha)
+        held_out = scores[meta["fold"] == fold]
+        rows.append(pd.DataFrame({"record_id": held_out.index, "fold": fold,
+                                  "source_id": meta.loc[held_out.index, "source_id"].to_numpy(),
                                   "score": held_out.to_numpy(), "q": q,
                                   "covered": held_out.to_numpy() <= q}))
     return pd.concat(rows, ignore_index=True)

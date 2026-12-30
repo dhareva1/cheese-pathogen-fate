@@ -22,7 +22,7 @@ import pandas as pd
 
 from cheese_fate.combase import load_exports
 from cheese_fate.experiment import (
-    MODELS, Config, cross_validate, fold_assignment, fold_parameters,
+    MODELS, Config, batch_groups, cross_validate, fold_assignment, fold_parameters,
 )
 from cheese_fate.mechanistic import curves_from_observations
 from cheese_fate.organisms import BOUNDS, FREE, PRESETS
@@ -77,7 +77,7 @@ def main() -> None:
         observations = pd.read_csv(args.processed / f"observations_{name}.csv")
         observations = observations[~observations["source_id"].isin(args.exclude_sources)]
         records, excluded = build_records(observations, export, lab_links)
-        n_folds = args.folds or len({getattr(r, args.group) for r in records})
+        n_folds = args.folds or len(set(batch_groups(records, args.group)))
         assignment = fold_assignment(records, args.group, n_folds, args.seed)
 
         # Reuse the baseline's fold parameters only when its split is the same.

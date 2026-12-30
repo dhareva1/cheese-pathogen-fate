@@ -8,6 +8,8 @@ on the same held-out targets in each resample.
 - :func:`source_sums`: per-source sufficient statistics on detected targets.
 - :func:`validation_table`: pooled RMSE, skill, bias and accuracy factors and the acceptable
   simulation zone, each with a source-bootstrap 95% interval.
+- :func:`source_weighted_table`: skill with every source weighted equally (sensitivity
+  analysis to the pooled, observation-weighted skill).
 - :func:`paired_difference`: RMSE(a) − RMSE(b) with interval and bootstrap p-value.
 - :func:`holm`: Holm–Bonferroni adjustment.
 
@@ -124,6 +126,41 @@ def validation_table(predictions: pd.DataFrame, reference: str = "persistence",
             per_source_ref = np.sqrt(ref[present, 1] / ref[present, 0])
             row["sources_better"] = int(np.sum(per_source < per_source_ref))
         rows.append(row)
+    return pd.DataFrame(rows)
+
+
+def source_weighted_table(predictions: pd.DataFrame, reference: str = "persistence",
+                          n_boot: int = 2000, seed: int = 0) -> pd.DataFrame:
+    """Skill with each held-out source weighted equally instead of each observation.
+
+    ``skill_eq = 1 − sqrt(mean_s MSE_s) / sqrt(mean_s MSE_ref,s)`` over sources with detected
+    targets, with a source-bootstrap 95% interval and one-sided p-value; ``median_source_skill``
+    is the median of the per-source skills ``1 − RMSE_s / RMSE_ref,s``.
+    """
+    sums = source_sums(predictions)
+    sources = np.sort(sums["source_id"].unique())
+    arrays = _matrix(sums, sources)
+    weights = bootstrap_weights(sources.size, n_boot, seed)
+    rows = []
+    for (model, mode, origin), array in arrays.items():
+        ref = arrays.get((reference, mode, origin))
+        if ref is None or model == reference:
+            continue
+        present = (array[:, 0] > 0) & (ref[:, 0] > 0)
+        mse = array[present, 1] / array[present, 0]
+        mse_ref = ref[present, 1] / ref[present, 0]
+        w = weights[:, present].astype(float)
+        with np.errstate(invalid="ignore", divide="ignore"):
+            boot = 1.0 - np.sqrt((w @ mse) / w.sum(axis=1)) / np.sqrt((w @ mse_ref) / w.sum(axis=1))
+        low, high = _interval(boot)
+        with np.errstate(invalid="ignore", divide="ignore"):
+            per_source = 1.0 - np.sqrt(mse) / np.sqrt(mse_ref)
+        rows.append({"model": model, "mode": mode, "origin_h": origin,
+                     "n_sources": int(present.sum()),
+                     "skill_eq": float(1.0 - np.sqrt(mse.mean()) / np.sqrt(mse_ref.mean())),
+                     "skill_eq_lo": low, "skill_eq_hi": high, "p_skill_eq": _p_greater(boot),
+                     # a source predicted exactly by the reference has no finite skill
+                     "median_source_skill": float(np.median(per_source[np.isfinite(per_source)]))})
     return pd.DataFrame(rows)
 
 

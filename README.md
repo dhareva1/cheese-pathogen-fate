@@ -122,9 +122,18 @@ python scripts/run_experiments.py --group food --name food_lablinks \
 python scripts/run_experiments.py --group source_id --name source_id_noEcSa --exclude-sources Ec Sa
 python scripts/run_experiments.py --group food --name food_noEcSa --exclude-sources Ec Sa
 
+# influential-source and detection-limit sensitivity (Section 3.6; Tables S11-S12)
+python scripts/run_experiments.py --group source_id --name source_id_noVT --exclude-sources VT
+python scripts/make_lod_variants.py
+python scripts/run_experiments.py --name source_id_lod_minus05 \
+    --processed data/processed/cheese_lod_minus05 --baseline none
+python scripts/run_experiments.py --name source_id_lod_plating \
+    --processed data/processed/cheese_lod_plating --baseline none
+
 # bootstrap intervals and paired tests, then figures and supplementary tables
 python scripts/run_inference.py --names source_id food source_id_seed1 source_id_seed2 \
-    source_id_loso source_id_lablinks food_lablinks source_id_noEcSa food_noEcSa
+    source_id_loso source_id_lablinks food_lablinks source_id_noEcSa food_noEcSa \
+    source_id_noVT source_id_lod_minus05 source_id_lod_plating
 python scripts/summarize_robustness.py
 python scripts/make_publication_figures.py
 python scripts/make_supplementary_tables.py

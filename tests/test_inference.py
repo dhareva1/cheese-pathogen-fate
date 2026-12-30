@@ -75,3 +75,16 @@ def test_bootstrap_resamples_whole_sources():
 def test_holm():
     adjusted = inference.holm([0.01, 0.04, 0.03])
     assert adjusted == pytest.approx([0.03, 0.06, 0.06])
+
+
+def test_source_weighted_skill_weights_sources_equally():
+    frame = predictions()
+    table = inference.source_weighted_table(frame, n_boot=200)
+    row = table.iloc[0]
+    assert row["model"] == "good" and row["n_sources"] == 12
+    assert 0.0 < row["skill_eq_lo"] < row["skill_eq"] < row["skill_eq_hi"]
+    assert row["p_skill_eq"] < 0.05
+    # Duplicating one source's rows changes the pooled skill but not the equal-weight skill.
+    heavy = pd.concat([frame, frame[frame["source_id"] == "S0"]], ignore_index=True)
+    again = inference.source_weighted_table(heavy, n_boot=200).iloc[0]
+    assert again["skill_eq"] == pytest.approx(row["skill_eq"])

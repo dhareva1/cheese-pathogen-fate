@@ -161,3 +161,42 @@ def test_rebound_test_reports_direction():
     assert result["n_rebound_curves"] == 12
     assert result["wilcoxon_p_greater"] < 0.01 and result["spearman_rho"] == pytest.approx(1.0)
     assert math.isfinite(result["spearman_rho_all"])
+
+
+def test_fold_assignment_never_splits_a_batch():
+    from dataclasses import replace
+
+    from cheese_fate.experiment import batch_groups, fold_assignment
+
+    records = []
+    for i in range(12):
+        batch = f"B{i // 2}"
+        food = f"Cheese {i // 4}" if i != 3 else "Cheese other"  # B1 carries two labels
+        records.append(replace(record(f"{batch}_{i}", f"S{i // 4}"), batch_id=batch, food=food))
+    groups = batch_groups(records, "food")
+    assert groups[2] == groups[3]
+    for group in ("source_id", "food"):
+        assignment = fold_assignment(records, group, n_splits=3, seed=0)
+        folds = {}
+        for r, fold in zip(records, assignment):
+            folds.setdefault(r.batch_id, set()).add(fold)
+        assert all(len(f) == 1 for f in folds.values())
+
+
+def test_source_conformal_calibrates_on_source_maxima():
+    rows = []
+    for i in range(40):
+        t = np.array([24.0, 400.0])
+        rows.append(pd.DataFrame({
+            "record_id": f"r{i}", "source_id": f"s{i // 2}", "fold": (i // 2) % 4,
+            "time_h": t, "log_count": [5.0, 3.0], "censored": [False, False],
+            "predicted": np.array([5.0, 3.0]) + 0.1 * (i % 7),
+        }))
+    targets = pd.concat(rows, ignore_index=True)
+    record_level = analysis.cross_conformal(targets, alpha=0.2)
+    source_level = analysis.source_conformal(targets, alpha=0.2)
+    assert len(source_level) == 40
+    assert (source_level.groupby("record_id")["source_id"].nunique() == 1).all()
+    # Source maxima are at least as large as record scores, so the bands are no narrower.
+    assert source_level["q"].min() >= record_level["q"].min()
+    assert source_level.groupby("source_id")["covered"].all().mean() >= 0.8

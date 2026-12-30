@@ -62,9 +62,25 @@ class FoldResult:
     info: dict = field(default_factory=dict)
 
 
+def batch_groups(records: list[Record], group: str) -> np.ndarray:
+    """Group label per record, made constant within each batch.
+
+    A few batches carry two cheese labels (e.g. pasteurized and unpasteurized whey of one
+    batch); each batch takes its most frequent label (ties: alphabetical first) so that no
+    batch is split between training and test data.
+    """
+    labels = pd.DataFrame({"batch": [r.batch_id for r in records],
+                           "label": [str(getattr(r, group)) for r in records]})
+    counts = labels.groupby(["batch", "label"]).size().reset_index(name="n")
+    counts = counts.sort_values(["batch", "n", "label"], ascending=[True, False, True],
+                                kind="stable")
+    canonical = counts.drop_duplicates("batch").set_index("batch")["label"]
+    return labels["batch"].map(canonical).to_numpy()
+
+
 def fold_assignment(records: list[Record], group: str, n_splits: int, seed: int) -> np.ndarray:
     """Fold index per record; identical to the baseline split for the same group and seed."""
-    groups = np.array([getattr(record, group) for record in records])
+    groups = batch_groups(records, group)
     assignment = np.empty(len(records), dtype=int)
     for fold, (_, test) in enumerate(grouped_folds(groups, n_splits, seed)):
         assignment[test] = fold
