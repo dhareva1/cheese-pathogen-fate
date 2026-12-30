@@ -1,9 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article below and this software."
 title: "cheese-pathogen-fate: source-level validation of mechanistic, machine-learning and hybrid models for pathogen fate in traditional cheeses"
-version: v0.2.1-alpha
+version: v0.3.0-alpha
 license: MIT
-doi: 10.5281/zenodo.23334895
+# Concept DOI: always resolves to the latest version. The version DOI of a release
+# cannot be written into that release, because Zenodo mints it from the release itself.
+doi: 10.5281/zenodo.23334894
 repository-code: "https://github.com/dhareva1/cheese-pathogen-fate"
 authors:
   - family-names: Hareva

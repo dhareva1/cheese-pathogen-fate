@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cheese-fate"
-version = "0.1.0"
+version = "0.3.0a0"
 description = "Forecasting pathogen fate in traditional cheeses under dynamic conditions with an explainable hybrid mechanistic-ML model"
 readme = "README.md"
 requires-python = ">=3.9"
