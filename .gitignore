@@ -24,6 +24,9 @@ models/*
 reports/*
 !reports/.gitkeep
 
+# Manuscript, figures and reviews: kept out of the code repository
+publication/
+
 # ComBase data: downloaded and generated locally, not redistributed
 data/raw/*
 !data/raw/.gitkeep
